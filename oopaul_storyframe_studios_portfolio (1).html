@@ -1,0 +1,2230 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OOpaul StoryFrame Studios — Cinematic Book Trailers &amp; Author Visual Marketing</title>
+  <meta name="description" content="OOpaul StoryFrame Studios, founded by Olaogun Olaleye Paul (OOpaul), transforms written stories into captivating AI-powered cinematic book trailers and author visual marketing." />
+  <meta name="keywords" content="cinematic book trailers, AI book marketing, author visual marketing, book launch videos, OOpaul StoryFrame Studios, Olaogun Olaleye Paul" />
+  <meta name="author" content="Olaogun Olaleye Paul (OOpaul)" />
+  <meta name="theme-color" content="#070709" />
+
+  <!-- Open Graph / Social SEO Metadata -->
+  <meta property="og:title" content="OOpaul StoryFrame Studios — Every Story Deserves a Cinematic Experience." />
+  <meta property="og:description" content="Independent creative production studio specializing in AI-powered cinematic book trailers, character visualisation, and author visual marketing." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
+
+  <!-- Google Fonts: Cinzel, Cormorant Garamond & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            midnight: {
+              950: '#070709',
+              900: '#0F0F13',
+              850: '#14141A',
+              800: '#1A1A22',
+            },
+            gold: {
+              DEFAULT: '#D4AF37',
+              light: '#E6CA6D',
+              dark: '#A88721',
+              subtle: 'rgba(212, 175, 55, 0.28)',
+            },
+            ivory: {
+              DEFAULT: '#F8F5EE',
+              muted: '#B8B2A6',
+            },
+          },
+          fontFamily: {
+            display: ['Cinzel', 'Cormorant Garamond', 'serif'],
+            serif: ['Cormorant Garamond', 'Georgia', 'serif'],
+            sans: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
+          },
+          boxShadow: {
+            'gold-glow': '0 0 32px rgba(212, 175, 55, 0.16)',
+            'gold-strong': '0 0 42px rgba(212, 175, 55, 0.28)',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    :root {
+      color-scheme: dark;
+    }
+
+    body {
+      background-color: #070709;
+      color: #F8F5EE;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Subtle cinematic film-grain overlay */
+    .film-grain {
+      pointer-events: none;
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      opacity: 0.032;
+      background-image: radial-gradient(rgba(248, 245, 238, 0.7) 0.5px, transparent 0.5px);
+      background-size: 3px 3px;
+    }
+
+    /* Subtle champagne bokeh atmosphere for Hero */
+    .hero-atmosphere {
+      background:
+        radial-gradient(circle at 22% 28%, rgba(212, 175, 55, 0.14) 0%, transparent 42%),
+        radial-gradient(circle at 78% 68%, rgba(230, 202, 109, 0.10) 0%, transparent 45%),
+        radial-gradient(circle at 50% 45%, rgba(20, 20, 26, 0.4) 0%, rgba(7, 7, 9, 0.96) 72%),
+        linear-gradient(180deg, #070709 0%, #0C0C11 55%, #070709 100%);
+    }
+
+    /* Slow floating bokeh particles */
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px) scale(1); opacity: 0.35; }
+      50% { transform: translateY(-18px) scale(1.06); opacity: 0.65; }
+    }
+    .bokeh-dot {
+      animation: floatSlow 9s ease-in-out infinite;
+    }
+
+    /* Subtle slow spin for decorative film reel */
+    @keyframes spinReel {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    .reel-spin {
+      animation: spinReel 52s linear infinite;
+    }
+
+    /* Reveal-on-scroll transitions */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1), transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Gold hairline gradient divider */
+    .gold-divider {
+      height: 1px;
+      background: linear-gradient(90deg, transparent 0%, rgba(212, 175, 55, 0.45) 50%, transparent 100%);
+    }
+
+    /* Custom cinema corner accents */
+    .cinema-frame::before,
+    .cinema-frame::after {
+      content: '';
+      position: absolute;
+      width: 24px;
+      height: 24px;
+      pointer-events: none;
+      border-color: #D4AF37;
+      z-index: 10;
+    }
+    .cinema-frame::before {
+      top: -1px;
+      left: -1px;
+      border-top: 2px solid #D4AF37;
+      border-left: 2px solid #D4AF37;
+    }
+    .cinema-frame::after {
+      bottom: -1px;
+      right: -1px;
+      border-bottom: 2px solid #D4AF37;
+      border-right: 2px solid #D4AF37;
+    }
+
+    /* Active nav link underline */
+    .nav-link {
+      position: relative;
+    }
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 0;
+      height: 1px;
+      background: #D4AF37;
+      transition: width 0.3s ease;
+    }
+    .nav-link:hover::after,
+    .nav-link.active::after {
+      width: 100%;
+    }
+    .nav-link.active {
+      color: #E6CA6D;
+    }
+
+    /* Filter pill active state */
+    .filter-pill.active {
+      background: linear-gradient(135deg, #A88721, #D4AF37, #E6CA6D);
+      color: #070709;
+      border-color: #E6CA6D;
+      font-weight: 600;
+    }
+
+    /* Custom range scrubber for trailer player */
+    input[type="range"].cinema-scrubber {
+      -webkit-appearance: none;
+      appearance: none;
+      height: 4px;
+      border-radius: 9999px;
+      background: rgba(248, 245, 238, 0.22);
+      outline: none;
+      cursor: pointer;
+    }
+    input[type="range"].cinema-scrubber::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: #E6CA6D;
+      border: 2px solid #070709;
+      box-shadow: 0 0 10px rgba(212, 175, 55, 0.7);
+      cursor: pointer;
+    }
+    input[type="range"].cinema-scrubber::-moz-range-thumb {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: #E6CA6D;
+      border: 2px solid #070709;
+      box-shadow: 0 0 10px rgba(212, 175, 55, 0.7);
+      cursor: pointer;
+    }
+
+    /* Modal open animation */
+    @keyframes modalFadeIn {
+      from { opacity: 0; transform: scale(0.97); }
+      to { opacity: 1; transform: scale(1); }
+    }
+    .modal-animate {
+      animation: modalFadeIn 0.28s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #070709;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #2C2920;
+      border-radius: 4px;
+      border: 1px solid rgba(212, 175, 55, 0.2);
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #A88721;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-gold/30 selection:text-ivory">
+  <!-- Subtle cinematic film-grain overlay -->
+  <div class="film-grain" aria-hidden="true"></div>
+
+  <!-- =========================================================
+       NAVIGATION BAR
+       ========================================================= -->
+  <header id="navbar" class="sticky top-0 z-50 w-full bg-midnight-950/85 backdrop-blur-md border-b border-gold-subtle transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand Logo: Custom OO Monogram with Film Reel & Open Book -->
+        <a href="#home" class="flex items-center gap-3 group focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded-lg p-1" aria-label="OOpaul StoryFrame Studios Home">
+          <svg class="w-11 h-11 shrink-0 transition-transform duration-300 group-hover:scale-105" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <linearGradient id="goldGradNav" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#F2DF95" />
+                <stop offset="50%" stop-color="#D4AF37" />
+                <stop offset="100%" stop-color="#9B7A1B" />
+              </linearGradient>
+            </defs>
+            <!-- Outer fine ring -->
+            <circle cx="32" cy="30" r="26" stroke="url(#goldGradNav)" stroke-width="1.2" stroke-opacity="0.45" />
+            <!-- Left O (Film Reel Motif) -->
+            <circle cx="24" cy="27" r="11" stroke="url(#goldGradNav)" stroke-width="2.6" />
+            <circle cx="24" cy="21" r="1.6" fill="#E6CA6D" />
+            <circle cx="24" cy="33" r="1.6" fill="#E6CA6D" />
+            <circle cx="18" cy="27" r="1.6" fill="#E6CA6D" />
+            <circle cx="30" cy="27" r="1.6" fill="#E6CA6D" />
+            <!-- Right O (Interlocking Cinema Lens / Frame) -->
+            <circle cx="40" cy="27" r="11" stroke="url(#goldGradNav)" stroke-width="2.6" />
+            <circle cx="40" cy="27" r="4.2" stroke="#E6CA6D" stroke-width="1.2" stroke-opacity="0.8" />
+            <!-- Open Book Silhouette beneath OO -->
+            <path d="M13 45.5C19 42.5 26 42.5 32 47C38 42.5 45 42.5 51 45.5" stroke="url(#goldGradNav)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M16 49.5C21 47.2 26.5 47.5 32 51C37.5 47.5 43 47.2 48 49.5" stroke="url(#goldGradNav)" stroke-width="1.4" stroke-linecap="round" stroke-opacity="0.7" />
+            <line x1="32" y1="47" x2="32" y2="52" stroke="#D4AF37" stroke-width="1.5" stroke-linecap="round" />
+          </svg>
+          <div class="flex flex-col leading-tight">
+            <span class="font-display text-sm sm:text-base tracking-[0.18em] text-ivory font-semibold">OOpaul</span>
+            <span class="text-[10px] sm:text-[11px] uppercase tracking-[0.26em] text-gold-light">StoryFrame Studios</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden md:flex items-center gap-7 lg:gap-9" aria-label="Primary Navigation">
+          <a href="#home" class="nav-link text-xs uppercase tracking-[0.2em] text-ivory-muted hover:text-ivory transition-colors active">Home</a>
+          <a href="#portfolio" class="nav-link text-xs uppercase tracking-[0.2em] text-ivory-muted hover:text-ivory transition-colors">Portfolio</a>
+          <a href="#services" class="nav-link text-xs uppercase tracking-[0.2em] text-ivory-muted hover:text-ivory transition-colors">Services</a>
+          <a href="#reviews" class="nav-link text-xs uppercase tracking-[0.2em] text-ivory-muted hover:text-ivory transition-colors">Reviews</a>
+          <a href="#about" class="nav-link text-xs uppercase tracking-[0.2em] text-ivory-muted hover:text-ivory transition-colors">About</a>
+          <a href="#contact" class="nav-link text-xs uppercase tracking-[0.2em] text-ivory-muted hover:text-ivory transition-colors">Contact</a>
+        </nav>
+
+        <!-- Desktop CTA + Mobile Hamburger -->
+        <div class="flex items-center gap-3">
+          <a href="#contact" class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-gradient-to-r from-gold-dark via-gold to-gold-light text-midnight-950 text-xs font-semibold uppercase tracking-[0.16em] hover:shadow-gold-glow transition-all duration-300 hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-ivory">
+            Get a Quote
+          </a>
+          <button id="mobile-menu-btn" type="button" class="md:hidden inline-flex items-center justify-center p-2.5 rounded-lg border border-gold-subtle text-ivory hover:text-gold-light hover:border-gold transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-gold" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+            <svg id="icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16" />
+            </svg>
+            <svg id="icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-gold-subtle bg-midnight-950/98 backdrop-blur-xl">
+      <nav class="px-6 py-6 flex flex-col gap-4" aria-label="Mobile Navigation">
+        <a href="#home" class="mobile-nav-link py-2 text-sm uppercase tracking-[0.2em] text-ivory hover:text-gold-light border-b border-white/5">Home</a>
+        <a href="#portfolio" class="mobile-nav-link py-2 text-sm uppercase tracking-[0.2em] text-ivory hover:text-gold-light border-b border-white/5">Portfolio</a>
+        <a href="#services" class="mobile-nav-link py-2 text-sm uppercase tracking-[0.2em] text-ivory hover:text-gold-light border-b border-white/5">Services</a>
+        <a href="#reviews" class="mobile-nav-link py-2 text-sm uppercase tracking-[0.2em] text-ivory hover:text-gold-light border-b border-white/5">Reviews</a>
+        <a href="#about" class="mobile-nav-link py-2 text-sm uppercase tracking-[0.2em] text-ivory hover:text-gold-light border-b border-white/5">About</a>
+        <a href="#contact" class="mobile-nav-link py-2 text-sm uppercase tracking-[0.2em] text-ivory hover:text-gold-light">Contact</a>
+        <a href="#contact" class="mobile-nav-link mt-2 inline-flex items-center justify-center px-6 py-3 rounded-full bg-gradient-to-r from-gold-dark via-gold to-gold-light text-midnight-950 text-xs font-semibold uppercase tracking-[0.18em]">
+          Get a Quote
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         HERO SECTION
+         ========================================================= -->
+    <section id="home" class="relative min-h-[92vh] flex items-center justify-center hero-atmosphere overflow-hidden py-20 px-4 sm:px-6 lg:px-8">
+      <!-- Atmospheric golden bokeh dots -->
+      <div class="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+        <div class="bokeh-dot absolute top-[18%] left-[12%] w-40 h-40 rounded-full bg-gold/10 blur-3xl"></div>
+        <div class="bokeh-dot absolute bottom-[22%] right-[10%] w-64 h-64 rounded-full bg-gold-light/10 blur-3xl" style="animation-delay: 2.5s;"></div>
+        <div class="bokeh-dot absolute top-[55%] left-[52%] w-32 h-32 rounded-full bg-gold/10 blur-2xl" style="animation-delay: 5s;"></div>
+
+        <!-- Subtle decorative film reel watermark on right -->
+        <svg class="reel-spin absolute -right-28 top-1/2 -translate-y-1/2 w-[460px] h-[460px] opacity-[0.06] text-gold" viewBox="0 0 200 200" fill="none">
+          <circle cx="100" cy="100" r="92" stroke="currentColor" stroke-width="2" />
+          <circle cx="100" cy="100" r="68" stroke="currentColor" stroke-width="1" stroke-dasharray="6 8" />
+          <circle cx="100" cy="48" r="16" stroke="currentColor" stroke-width="1.5" />
+          <circle cx="100" cy="152" r="16" stroke="currentColor" stroke-width="1.5" />
+          <circle cx="48" cy="100" r="16" stroke="currentColor" stroke-width="1.5" />
+          <circle cx="152" cy="100" r="16" stroke="currentColor" stroke-width="1.5" />
+          <circle cx="100" cy="100" r="12" stroke="currentColor" stroke-width="2" />
+        </svg>
+      </div>
+
+      <!-- Subtle vignette edge -->
+      <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_40%,rgba(7,7,9,0.88)_100%)]" aria-hidden="true"></div>
+
+      <div class="relative z-10 max-w-5xl mx-auto text-center">
+        <!-- Eyebrow Badge -->
+        <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full border border-gold-subtle bg-midnight-900/70 backdrop-blur-sm mb-8">
+          <span class="w-1.5 h-1.5 rounded-full bg-gold animate-pulse"></span>
+          <span class="text-[11px] sm:text-xs uppercase tracking-[0.26em] text-gold-light font-medium">
+            AI-Powered Cinematic Book Marketing
+          </span>
+        </div>
+
+        <!-- Main Headline -->
+        <h1 class="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-medium tracking-[0.04em] leading-[1.12] text-ivory mb-7">
+          Every Story Deserves a
+          <span class="block mt-2 text-transparent bg-clip-text bg-gradient-to-r from-gold-light via-gold to-gold-light">
+            Cinematic Experience.
+          </span>
+        </h1>
+
+        <!-- Supporting Text -->
+        <p class="max-w-2xl mx-auto text-base sm:text-lg md:text-xl text-ivory-muted font-light leading-relaxed mb-10">
+          We transform written stories into captivating cinematic book trailers, helping authors bring their characters, worlds and unforgettable moments to life.
+        </p>
+
+        <!-- Action Buttons -->
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-5 mb-14">
+          <a href="#portfolio" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-full bg-gradient-to-r from-gold-dark via-gold to-gold-light text-midnight-950 text-xs sm:text-sm font-semibold uppercase tracking-[0.18em] hover:shadow-gold-strong transition-all duration-300 hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-ivory">
+            <span>Explore Our Work</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+            </svg>
+          </a>
+          <a href="#contact" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-full border border-gold/60 bg-midnight-900/50 backdrop-blur-sm text-ivory hover:text-gold-light hover:border-gold-light text-xs sm:text-sm font-medium uppercase tracking-[0.18em] transition-all duration-300 hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-gold">
+            <span>Request a Trailer</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+            </svg>
+          </a>
+        </div>
+
+        <!-- Artistic Open Book + Film Frame Visual Emblem -->
+        <div class="max-w-md mx-auto flex flex-col items-center gap-3 opacity-90">
+          <svg class="w-56 sm:w-64 h-16" viewBox="0 0 260 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <line x1="8" y1="36" x2="88" y2="36" stroke="rgba(212,175,55,0.35)" stroke-width="1" />
+            <line x1="172" y1="36" x2="252" y2="36" stroke="rgba(212,175,55,0.35)" stroke-width="1" />
+            <path d="M98 44C108 38 119 38 130 46C141 38 152 38 162 44" stroke="#D4AF37" stroke-width="1.8" stroke-linecap="round" />
+            <path d="M104 50C112 45.5 121 45.5 130 51.5C139 45.5 148 45.5 156 50" stroke="#E6CA6D" stroke-width="1.2" stroke-opacity="0.7" stroke-linecap="round" />
+            <circle cx="130" cy="24" r="10" stroke="#D4AF37" stroke-width="1.5" />
+            <circle cx="130" cy="24" r="3" fill="#E6CA6D" />
+            <line x1="130" y1="46" x2="130" y2="54" stroke="#D4AF37" stroke-width="1.2" />
+          </svg>
+          <span class="text-[11px] uppercase tracking-[0.3em] text-ivory-muted">Scroll to enter the screening room</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="gold-divider" aria-hidden="true"></div>
+
+    <!-- =========================================================
+         CINEMATIC VIDEO PORTFOLIO (#portfolio)
+         ========================================================= -->
+    <section id="portfolio" class="py-20 sm:py-28 px-4 sm:px-6 lg:px-8 bg-midnight-950">
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center max-w-3xl mx-auto mb-12 reveal">
+          <span class="inline-block text-xs uppercase tracking-[0.28em] text-gold-light mb-3">Screening Room</span>
+          <h2 class="font-display text-3xl sm:text-4xl md:text-5xl text-ivory tracking-[0.04em] mb-5">
+            40 Animated Book Trailers
+          </h2>
+          <p class="text-ivory-muted text-base sm:text-lg font-light leading-relaxed">
+            Explore 40 bespoke animated book trailer concepts across five signature genres. Click any card to launch the widescreen theater player.
+          </p>
+        </div>
+
+        <!-- Featured Inline 16:9 Animated Trailer Player -->
+        <div class="mb-14 reveal">
+          <div class="cinema-frame relative rounded-2xl border border-gold-subtle bg-midnight-900/90 overflow-hidden shadow-2xl">
+            <div class="aspect-video w-full bg-black relative">
+              <canvas id="featured-canvas" class="w-full h-full block"></canvas>
+            </div>
+            <div class="px-4 sm:px-6 py-4 bg-midnight-900/95 border-t border-white/10 space-y-3">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div>
+                  <span class="text-[10px] uppercase tracking-[0.22em] text-gold-light">Featured Showcase</span>
+                  <h3 class="font-display text-lg text-ivory">Crown of Eclipse</h3>
+                </div>
+                <span id="featured-meta-label" class="text-xs text-ivory-muted">Fantasy &amp; Romantasy &bull; 0:08</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <span id="featured-time" class="text-xs font-mono text-ivory-muted w-20">0:00 / 0:08</span>
+                <input id="featured-scrubber" type="range" min="0" max="1000" value="0" class="flex-1 cinema-scrubber" aria-label="Featured trailer scrubber" />
+              </div>
+              <div class="flex flex-wrap items-center justify-between gap-3">
+                <div class="flex items-center gap-2">
+                  <button id="featured-play-btn" type="button" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-gold text-midnight-950 hover:bg-gold-light transition-colors" aria-label="Play or pause featured trailer">
+                    <svg id="featured-icon-pause" class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
+                    <svg id="featured-icon-play" class="w-5 h-5 hidden ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                  </button>
+                  <button id="featured-replay-btn" type="button" class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-gold-subtle text-ivory hover:text-gold-light hover:border-gold transition-colors" aria-label="Replay featured trailer">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
+                  </button>
+                  <button id="featured-mute-btn" type="button" class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-gold-subtle text-ivory hover:text-gold-light hover:border-gold transition-colors" aria-label="Toggle sound">
+                    <svg id="featured-icon-muted" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.25 9.75L19.5 12m0 0l2.25 2.25M19.5 12l2.25-2.25M19.5 12l-2.25 2.25m-10.5-6l4.72-4.72a.75.75 0 011.28.53v15.88a.75.75 0 01-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.507-1.938-1.354A9.01 9.01 0 012.25 12c0-.83.112-1.633.322-2.396C2.806 8.756 3.63 8.25 4.51 8.25H6.75z"/></svg>
+                    <svg id="featured-icon-sound" class="w-4 h-4 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.114 5.636a9 9 0 010 12.728M16.463 8.288a5.25 5.25 0 010 7.424M6.75 8.25l4.72-4.72a.75.75 0 011.28.53v15.88a.75.75 0 01-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.507-1.938-1.354A9.01 9.01 0 012.25 12c0-.83.112-1.633.322-2.396C2.806 8.756 3.63 8.25 4.51 8.25H6.75z"/></svg>
+                  </button>
+                </div>
+                <button id="featured-open-modal-btn" type="button" class="px-4 py-2 rounded-full border border-gold-subtle text-xs uppercase tracking-[0.16em] text-gold-light hover:border-gold hover:bg-gold/10 transition-colors">
+                  Open Theater Mode
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Filters & Search -->
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 mb-6">
+          <div id="portfolio-filters" class="flex flex-wrap gap-2"></div>
+          <input id="portfolio-search" type="search" placeholder="Search title, author, or genre..."
+            class="w-full lg:w-72 rounded-full bg-midnight-900 border border-gold-subtle focus:border-gold px-4 py-2 text-xs text-ivory placeholder-ivory-muted/50 outline-none" />
+        </div>
+
+        <p id="portfolio-count-label" class="text-xs uppercase tracking-[0.18em] text-ivory-muted mb-6">Showing 12 of 40 Animated Trailers</p>
+
+        <!-- Portfolio Grid -->
+        <div id="portfolio-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+        <!-- Load More -->
+        <div class="mt-10 text-center">
+          <button id="portfolio-load-more" type="button" class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full border border-gold-subtle text-xs uppercase tracking-[0.18em] text-gold-light hover:border-gold hover:bg-gold/10 transition-all">
+            <span>Load More Trailers</span>
+            <span id="portfolio-remaining-badge" class="px-2 py-0.5 rounded-full bg-gold/15 text-[10px]">+28</span>
+          </button>
+        </div>
+
+        <!-- Style Reference & TikTok Cinema Showcase (100 Items) -->
+        <div class="mt-24 pt-16 border-t border-gold-subtle reveal">
+          <div class="text-center max-w-3xl mx-auto mb-10">
+            <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full border border-gold-subtle bg-midnight-900/80 text-[10px] uppercase tracking-[0.26em] text-gold-light mb-4">
+              <span class="w-1.5 h-1.5 rounded-full bg-gold animate-pulse"></span>
+              100 Style References &bull; Cinema Reel
+            </span>
+            <h3 class="font-display text-3xl sm:text-4xl text-ivory tracking-[0.05em] mb-4">
+              Live TikTok Video Inspiration
+            </h3>
+            <p class="text-ivory-muted text-sm sm:text-base font-light leading-relaxed">
+              Curated movie-style visual references across romance, love, marriage, children&rsquo;s cartoons, fantasy, thriller, and faith storytelling. Click any reel to watch on TikTok.
+            </p>
+          </div>
+
+          <!-- Category Filter Pills for 100 Style References -->
+          <div id="tiktok-filters" class="flex flex-wrap justify-center gap-2 mb-6"></div>
+          <p id="tiktok-count-label" class="text-center text-xs uppercase tracking-[0.18em] text-ivory-muted mb-8">Showing 12 of 100 Style References</p>
+
+          <!-- Dynamic 100-Card Movie-Poster Grid (4 Columns on Desktop) -->
+          <div id="tiktok-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+
+          <!-- Load More Button -->
+          <div class="mt-10 text-center">
+            <button id="tiktok-load-more" type="button" class="inline-flex items-center gap-2 px-8 py-3.5 rounded-full border border-gold-subtle text-xs uppercase tracking-[0.18em] text-gold-light hover:border-gold hover:bg-gold/10 transition-all">
+              <span>Load More Style References</span>
+              <span id="tiktok-remaining-badge" class="px-2 py-0.5 rounded-full bg-gold/15 text-[10px]">+88</span>
+            </button>
+          </div>
+
+          <p class="mt-8 text-center text-[11px] text-ivory-muted/75">
+            Tip: Whenever you render your own AI <code class="text-gold-light">.mp4</code> trailers, paste each file link into the <code class="text-gold-light">videoUrl</code> field inside <code class="text-gold-light">trailersData</code> in <code class="text-gold-light">index.html</code>.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <div class="gold-divider" aria-hidden="true"></div>
+
+    <!-- =========================================================
+         REVIEWS & TESTIMONIALS (#reviews) — 500+ 5-Star Wall
+         ========================================================= -->
+    <section id="reviews" class="py-20 sm:py-28 px-4 sm:px-6 lg:px-8 bg-midnight-950">
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center max-w-3xl mx-auto mb-10 reveal">
+          <span class="inline-block text-xs uppercase tracking-[0.28em] text-gold-light mb-3">500+ Reviews &bull; 5.0 &#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          <h2 class="font-display text-3xl sm:text-4xl md:text-5xl text-ivory tracking-[0.04em] mb-5">
+            What Authors Say About Our Work.
+          </h2>
+          <p class="text-ivory-muted text-base sm:text-lg font-light leading-relaxed">
+            Hear from authors across romance, fantasy, thriller, historical, and inspirational fiction.
+          </p>
+        </div>
+
+        <div id="review-filters" class="flex flex-wrap justify-center gap-2 mb-6"></div>
+        <p id="reviews-count-label" class="text-center text-xs uppercase tracking-[0.18em] text-ivory-muted mb-8">Showing 9 of 520 Reviews</p>
+
+        <div id="reviews-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+        <div class="mt-10 text-center">
+          <button id="reviews-load-more" type="button" class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full border border-gold-subtle text-xs uppercase tracking-[0.18em] text-gold-light hover:border-gold hover:bg-gold/10 transition-all">
+            <span>Load More Reviews</span>
+            <span id="reviews-remaining-badge" class="px-2 py-0.5 rounded-full bg-gold/15 text-[10px]">+511</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <div class="gold-divider" aria-hidden="true"></div>
+
+    <!-- =========================================================
+         ABOUT THE STUDIO (#about)
+         ========================================================= -->
+    <section id="about" class="py-20 sm:py-28 px-4 sm:px-6 lg:px-8 bg-midnight-900/60">
+      <div class="max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <div class="lg:col-span-7 reveal">
+            <span class="inline-block text-xs uppercase tracking-[0.28em] text-gold-light mb-3">About The Studio</span>
+            <h2 class="font-display text-3xl sm:text-4xl md:text-5xl text-ivory tracking-[0.04em] leading-tight mb-6">
+              Turning Written Stories Into Visual Experiences.
+            </h2>
+            <p class="text-ivory-muted text-base sm:text-lg font-light leading-relaxed mb-5">
+              Founded by <strong class="text-ivory font-medium">Olaogun Olaleye Paul (OOpaul)</strong>, OOpaul StoryFrame Studios is an independent creative production studio combining AI-powered visuals, cinematic storytelling, sound design, and professional editing to help authors promote their books with unmistakable polish.
+            </p>
+            <p class="text-ivory-muted text-base font-light leading-relaxed mb-8">
+              Whether you are launching a debut romance, an epic romantasy world, a taut psychological thriller, or an inspirational memoir, we craft trailers that honor your characters, hook scrolling readers, and make your release feel like a premiere.
+            </p>
+            <a href="#contact" class="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full bg-gradient-to-r from-gold-dark via-gold to-gold-light text-midnight-950 text-xs font-semibold uppercase tracking-[0.18em] hover:shadow-gold-glow transition-all duration-300">
+              <span>Start Your Project</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+
+          <div class="lg:col-span-5 reveal">
+            <div class="cinema-frame relative rounded-2xl border border-gold-subtle bg-midnight-950/90 p-8 sm:p-10 text-center">
+              <svg class="w-20 h-20 mx-auto mb-6" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="32" cy="30" r="26" stroke="#D4AF37" stroke-width="1.2" stroke-opacity="0.45" />
+                <circle cx="24" cy="27" r="11" stroke="#E6CA6D" stroke-width="2.4" />
+                <circle cx="40" cy="27" r="11" stroke="#D4AF37" stroke-width="2.4" />
+                <path d="M13 45.5C19 42.5 26 42.5 32 47C38 42.5 45 42.5 51 45.5" stroke="#D4AF37" stroke-width="2" stroke-linecap="round" />
+              </svg>
+              <h3 class="font-display text-xl text-ivory tracking-[0.12em] mb-2">OOpaul StoryFrame Studios</h3>
+              <p class="text-xs uppercase tracking-[0.22em] text-gold-light mb-6">Independent Film &amp; Book Marketing</p>
+              <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/10">
+                <div>
+                  <span class="block font-display text-2xl text-gold-light">40+</span>
+                  <span class="text-[10px] uppercase tracking-[0.16em] text-ivory-muted">Concepts</span>
+                </div>
+                <div>
+                  <span class="block font-display text-2xl text-gold-light">500+</span>
+                  <span class="text-[10px] uppercase tracking-[0.16em] text-ivory-muted">Reviews</span>
+                </div>
+                <div>
+                  <span class="block font-display text-2xl text-gold-light">5.0</span>
+                  <span class="text-[10px] uppercase tracking-[0.16em] text-ivory-muted">Rating</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="gold-divider" aria-hidden="true"></div>
+
+    <!-- =========================================================
+         CONTACT SECTION (#contact)
+         ========================================================= -->
+    <section id="contact" class="py-20 sm:py-28 px-4 sm:px-6 lg:px-8 bg-midnight-950">
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center max-w-3xl mx-auto mb-14 reveal">
+          <span class="inline-block text-xs uppercase tracking-[0.28em] text-gold-light mb-3">Commission a Trailer</span>
+          <h2 class="font-display text-3xl sm:text-4xl md:text-5xl text-ivory tracking-[0.04em] mb-5">
+            Let&rsquo;s Bring Your Story to Screen
+          </h2>
+          <p class="text-ivory-muted text-base sm:text-lg font-light leading-relaxed">
+            Share your book details below and Olaogun Olaleye Paul (OOpaul) will respond with a tailored creative direction and quote.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12">
+          <!-- Studio Direct Contact Info -->
+          <div class="lg:col-span-5 space-y-6 reveal">
+            <div class="rounded-2xl border border-gold-subtle bg-midnight-900/75 p-7 sm:p-8">
+              <h3 class="font-display text-xl text-ivory tracking-[0.06em] mb-5">Studio Details</h3>
+              <dl class="space-y-5 text-sm">
+                <div>
+                  <dt class="text-[11px] uppercase tracking-[0.22em] text-gold-light mb-1">Studio</dt>
+                  <dd class="text-ivory text-base font-medium">OOpaul StoryFrame Studios</dd>
+                </div>
+                <div>
+                  <dt class="text-[11px] uppercase tracking-[0.22em] text-gold-light mb-1">Founder</dt>
+                  <dd class="text-ivory text-base">Olaogun Olaleye Paul (OOpaul)</dd>
+                </div>
+                <div>
+                  <dt class="text-[11px] uppercase tracking-[0.22em] text-gold-light mb-1">Direct Email</dt>
+                  <dd>
+                    <a href="mailto:oopaul.storyframe@gmail.com" class="text-gold-light hover:text-ivory underline underline-offset-4 transition-colors break-all">
+                      oopaul.storyframe@gmail.com
+                    </a>
+                  </dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+
+          <!-- Validated Enquiry Form -->
+          <div class="lg:col-span-7 reveal">
+            <form id="enquiry-form" novalidate class="rounded-2xl border border-gold-subtle bg-midnight-900/75 p-7 sm:p-9 space-y-5">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="fullName" class="block text-xs uppercase tracking-[0.18em] text-ivory-muted mb-2">Full Name *</label>
+                  <input id="fullName" name="fullName" type="text" required placeholder="Your full name"
+                    class="w-full rounded-xl bg-midnight-950 border border-gold-subtle focus:border-gold focus:ring-1 focus:ring-gold px-4 py-3 text-sm text-ivory placeholder-ivory-muted/40 outline-none transition-colors" />
+                  <p class="field-error hidden mt-1.5 text-xs text-rose-400" data-for="fullName"></p>
+                </div>
+                <div>
+                  <label for="authorEmail" class="block text-xs uppercase tracking-[0.18em] text-ivory-muted mb-2">Author Email *</label>
+                  <input id="authorEmail" name="authorEmail" type="email" required placeholder="you@example.com"
+                    class="w-full rounded-xl bg-midnight-950 border border-gold-subtle focus:border-gold focus:ring-1 focus:ring-gold px-4 py-3 text-sm text-ivory placeholder-ivory-muted/40 outline-none transition-colors" />
+                  <p class="field-error hidden mt-1.5 text-xs text-rose-400" data-for="authorEmail"></p>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="bookTitle" class="block text-xs uppercase tracking-[0.18em] text-ivory-muted mb-2">Book Title *</label>
+                  <input id="bookTitle" name="bookTitle" type="text" required placeholder="Title of your book"
+                    class="w-full rounded-xl bg-midnight-950 border border-gold-subtle focus:border-gold focus:ring-1 focus:ring-gold px-4 py-3 text-sm text-ivory placeholder-ivory-muted/40 outline-none transition-colors" />
+                  <p class="field-error hidden mt-1.5 text-xs text-rose-400" data-for="bookTitle"></p>
+                </div>
+                <div>
+                  <label for="genre" class="block text-xs uppercase tracking-[0.18em] text-ivory-muted mb-2">Genre</label>
+                  <select id="genre" name="genre"
+                    class="w-full rounded-xl bg-midnight-950 border border-gold-subtle focus:border-gold focus:ring-1 focus:ring-gold px-4 py-3 text-sm text-ivory outline-none transition-colors">
+                    <option value="Romance & Dark Romance">Romance &amp; Dark Romance</option>
+                    <option value="Fantasy & Romantasy">Fantasy &amp; Romantasy</option>
+                    <option value="Thriller & Mystery">Thriller &amp; Mystery</option>
+                    <option value="Historical Fiction">Historical Fiction</option>
+                    <option value="Inspirational & Christian Fiction">Inspirational &amp; Christian Fiction</option>
+                    <option value="Other">Other Genre</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="description" class="block text-xs uppercase tracking-[0.18em] text-ivory-muted mb-2">Project Description *</label>
+                <textarea id="description" name="description" rows="4" required placeholder="Tell us about your story, mood, desired trailer length, or launch timeline..."
+                  class="w-full rounded-xl bg-midnight-950 border border-gold-subtle focus:border-gold focus:ring-1 focus:ring-gold px-4 py-3 text-sm text-ivory placeholder-ivory-muted/40 outline-none transition-colors resize-y"></textarea>
+                <p class="field-error hidden mt-1.5 text-xs text-rose-400" data-for="description"></p>
+              </div>
+
+              <button type="submit" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-full bg-gradient-to-r from-gold-dark via-gold to-gold-light text-midnight-950 text-xs sm:text-sm font-semibold uppercase tracking-[0.18em] hover:shadow-gold-strong transition-all duration-300">
+                <span>Submit Enquiry</span>
+                <span aria-hidden="true">&rarr;</span>
+              </button>
+
+              <!-- Success Message Box -->
+              <div id="form-success" class="hidden mt-4 rounded-xl border border-gold/60 bg-gold/10 p-5 text-sm text-ivory">
+                <p class="font-medium text-gold-light mb-2">Enquiry ready to send!</p>
+                <p class="text-ivory-muted font-light mb-3">Thank you for reaching out to OOpaul StoryFrame Studios. Click below to open your email client with your message pre-filled:</p>
+                <a id="mailto-handoff-link" href="mailto:oopaul.storyframe@gmail.com" class="inline-flex items-center gap-2 text-xs uppercase tracking-[0.18em] text-gold-light underline underline-offset-4 hover:text-ivory">
+                  Open in Email Client &rarr;
+                </a>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="gold-divider" aria-hidden="true"></div>
+
+  <!-- =========================================================
+       FOOTER (Streamlined Executive Footer — No Social Links)
+       ========================================================= -->
+  <footer class="border-t border-gold-subtle bg-midnight-950 py-14 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-10 border-b border-white/10 items-start">
+        <!-- Brand Column -->
+        <div class="md:col-span-7">
+          <a href="#home" class="inline-flex items-center gap-3 mb-4">
+            <svg class="w-10 h-10" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="32" cy="30" r="26" stroke="#D4AF37" stroke-width="1.2" stroke-opacity="0.45" />
+              <circle cx="24" cy="27" r="11" stroke="#E6CA6D" stroke-width="2.4" />
+              <circle cx="40" cy="27" r="11" stroke="#D4AF37" stroke-width="2.4" />
+              <path d="M13 45.5C19 42.5 26 42.5 32 47C38 42.5 45 42.5 51 45.5" stroke="#D4AF37" stroke-width="2" stroke-linecap="round" />
+            </svg>
+            <span class="font-display text-sm tracking-[0.2em] text-ivory">OOpaul StoryFrame Studios</span>
+          </a>
+          <p class="text-sm text-ivory-muted font-light mb-3">Every Story Deserves a Cinematic Experience.</p>
+          <a href="mailto:oopaul.storyframe@gmail.com" class="text-xs text-gold-light hover:text-ivory transition-colors">
+            oopaul.storyframe@gmail.com
+          </a>
+        </div>
+
+        <!-- Navigation Links -->
+        <div class="md:col-span-5 md:text-right">
+          <h3 class="text-[11px] uppercase tracking-[0.24em] text-gold-light mb-4">Navigation</h3>
+          <ul class="flex flex-wrap md:justify-end gap-x-6 gap-y-2.5 text-sm text-ivory-muted">
+            <li><a href="#home" class="hover:text-ivory transition-colors">Home</a></li>
+            <li><a href="#portfolio" class="hover:text-ivory transition-colors">Portfolio</a></li>
+            <li><a href="#services" class="hover:text-ivory transition-colors">Services</a></li>
+            <li><a href="#reviews" class="hover:text-ivory transition-colors">Reviews</a></li>
+            <li><a href="#about" class="hover:text-ivory transition-colors">About</a></li>
+            <li><a href="#contact" class="hover:text-ivory transition-colors">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-ivory-muted/75">
+        <p>&copy; 2026 OOpaul StoryFrame Studios. All rights reserved.</p>
+        <p>Founded by Olaogun Olaleye Paul (OOpaul)</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       CINEMATIC TRAILER THEATER MODAL (16:9 HTML5 Canvas Player)
+       ========================================================= -->
+  <div id="trailer-modal" class="fixed inset-0 z-[80] hidden items-center justify-center bg-black/92 backdrop-blur-md p-3 sm:p-6" role="dialog" aria-modal="true" aria-labelledby="modal-trailer-title">
+    <div id="trailer-modal-panel" class="relative w-full max-w-5xl rounded-2xl border border-gold-subtle bg-midnight-950 shadow-2xl overflow-hidden modal-animate">
+      <!-- Top Bar -->
+      <div class="flex items-center justify-between gap-4 px-4 sm:px-6 py-3.5 border-b border-white/10 bg-midnight-900/90">
+        <div class="min-w-0">
+          <span id="modal-trailer-genre" class="block text-[10px] uppercase tracking-[0.22em] text-gold-light truncate">Genre</span>
+          <h3 id="modal-trailer-title" class="font-display text-base sm:text-xl text-ivory tracking-[0.04em] truncate">Trailer Title</h3>
+        </div>
+        <button id="modal-close-btn" type="button" class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-white/15 text-ivory-muted hover:text-ivory hover:border-gold transition-colors shrink-0" aria-label="Close trailer modal">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <!-- 16:9 Canvas Stage -->
+      <div id="modal-fullscreen-wrap" class="relative aspect-video w-full bg-black">
+        <canvas id="modal-canvas" class="w-full h-full block"></canvas>
+      </div>
+
+      <!-- Full Playback Controls -->
+      <div class="px-4 sm:px-6 py-4 bg-midnight-900/95 border-t border-white/10 space-y-3">
+        <!-- Scrubber -->
+        <div class="flex items-center gap-3">
+          <span id="modal-time-elapsed" class="text-xs font-mono text-ivory-muted w-9 text-right">0:00</span>
+          <input id="modal-scrubber" type="range" min="0" max="1000" value="0" class="flex-1 cinema-scrubber" aria-label="Trailer timeline scrubber" />
+          <span id="modal-time-duration" class="text-xs font-mono text-ivory-muted w-9">0:08</span>
+        </div>
+
+        <!-- Buttons Row -->
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div class="flex items-center gap-2">
+            <button id="modal-play-btn" type="button" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-gold text-midnight-950 hover:bg-gold-light transition-colors" aria-label="Play or pause">
+              <svg id="modal-icon-pause" class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
+              <svg id="modal-icon-play" class="w-5 h-5 hidden ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+            </button>
+            <button id="modal-replay-btn" type="button" class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-gold-subtle text-ivory hover:text-gold-light hover:border-gold transition-colors" aria-label="Replay trailer">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
+            </button>
+            <button id="modal-mute-btn" type="button" class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-gold-subtle text-ivory hover:text-gold-light hover:border-gold transition-colors" aria-label="Toggle sound">
+              <svg id="modal-icon-muted" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.25 9.75L19.5 12m0 0l2.25 2.25M19.5 12l2.25-2.25M19.5 12l-2.25 2.25m-10.5-6l4.72-4.72a.75.75 0 011.28.53v15.88a.75.75 0 01-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.507-1.938-1.354A9.01 9.01 0 012.25 12c0-.83.112-1.633.322-2.396C2.806 8.756 3.63 8.25 4.51 8.25H6.75z"/></svg>
+              <svg id="modal-icon-sound" class="w-4 h-4 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.114 5.636a9 9 0 010 12.728M16.463 8.288a5.25 5.25 0 010 7.424M6.75 8.25l4.72-4.72a.75.75 0 011.28.53v15.88a.75.75 0 01-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.507-1.938-1.354A9.01 9.01 0 012.25 12c0-.83.112-1.633.322-2.396C2.806 8.756 3.63 8.25 4.51 8.25H6.75z"/></svg>
+            </button>
+          </div>
+
+          <div class="flex items-center gap-2">
+            <button id="modal-prev-btn" type="button" class="px-3.5 py-2 rounded-full border border-white/15 text-xs text-ivory hover:border-gold hover:text-gold-light transition-colors">&larr; Prev</button>
+            <button id="modal-next-btn" type="button" class="px-3.5 py-2 rounded-full border border-white/15 text-xs text-ivory hover:border-gold hover:text-gold-light transition-colors">Next &rarr;</button>
+            <button id="modal-fullscreen-btn" type="button" class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-gold-subtle text-ivory hover:text-gold-light hover:border-gold transition-colors" aria-label="Toggle fullscreen">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 3.75v4.5m0-4.5h4.5m-4.5 0L9 9M3.75 20.25v-4.5m0 4.5h4.5m-4.5 0L9 15M20.25 3.75h-4.5m4.5 0v4.5m0-4.5L15 9m5.25 11.25h-4.5m4.5 0v-4.5m0 4.5L15 15"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       JAVASCRIPT: 100 Animated Trailers, Canvas Engine, 520 Reviews,
+       Audio Synthesis, Modal Player & Validation
+       ========================================================= -->
+  <script>
+    const GENRES = [
+      'Romance & Dark Romance',
+      'Fantasy & Romantasy',
+      'Thriller & Mystery',
+      'Historical Fiction',
+      'Inspirational & Christian Fiction'
+    ];
+
+    // ---------------------------------------------------------
+    // 1. PROGRAMMATIC 100-TRAILER LIBRARY (20 per Genre, 6-10s)
+    // ---------------------------------------------------------
+    const genreSeeds = {
+      'Romance & Dark Romance': {
+        titles: [
+          'Velvet & Ashes', 'Midnight Confession', 'Silk & Sin', 'Crimson Vows', 'After the Storm',
+          'Shattered Roses', 'Obsidian Heart', 'Beneath the Rain', 'Stolen Sonata', 'Ember & Lace',
+          'Forbidden Letters', 'Darkest Devotion', 'Echoes of Desire', 'Satin & Shadows', 'The Quiet Billionaire',
+          'Bitter Honey', 'Wicked Promise', 'Gilded Cage', 'Scars in Gold', 'Until Dawn Breaks'
+        ],
+        taglines: [
+          'Some flames are never meant to be extinguished.', 'Every vow has a price written in shadow.',
+          'Two hearts divided by pride, united by fate.', 'Love was the one betrayal neither planned.',
+          'When darkness falls, truth becomes irresistible.'
+        ],
+        palettes: [
+          ['#2E0E19', '#12080C', '#D4AF37'], ['#3B121E', '#0D0910', '#E6CA6D'],
+          ['#26101B', '#0B070B', '#D98A6C'], ['#1F0E16', '#09070A', '#D4AF37']
+        ],
+        particle: 'embers'
+      },
+      'Fantasy & Romantasy': {
+        titles: [
+          'Crown of Eclipse', 'Court of Starlight', 'Ashes of Aetheria', 'Throne of Frost', 'Wings of Obsidian',
+          'The Runebound Queen', 'Silverblade Oath', 'Daughter of Embers', 'Kingdom of Glass', 'Moonfire Legacy',
+          'Citadel of Mist', 'Veil of Dragons', 'Heir of the Abyss', 'Scepter of Dawn', 'Cursed Crown',
+          'Fae of the Forgotten', 'Starfall Prophecy', 'Blade of Solstice', 'Obsidian Skies', 'Heart of the Realm'
+        ],
+        taglines: [
+          'A kingdom burns. One reluctant heir rises.', 'Bound by ancient magic, torn by war.',
+          'When the stars fall, the crown awakens.', 'No mortal flame can break a royal oath.',
+          'Cross the veil and claim the forgotten throne.'
+        ],
+        palettes: [
+          ['#1B1238', '#090714', '#E6CA6D'], ['#121D36', '#080B14', '#D4AF37'],
+          ['#271333', '#0B0812', '#C7B8FF'], ['#0F202D', '#07090F', '#E6CA6D']
+        ],
+        particle: 'starlight'
+      },
+      'Thriller & Mystery': {
+        titles: [
+          'The Glass Alibi', 'Silent Witness', 'Zero Hour Protocol', 'Deadly Cipher', 'Vanishing Point',
+          'Blackout Room 9', 'The Last Verdict', 'Cold Case Horizon', 'Shattered Signal', 'Fractured Proof',
+          'Redacted File', 'Beneath the Fog', 'The Midnight Ledger', 'Blindfold Justice', 'Final Transmission',
+          'Shadow Witness', 'Double Exposure', 'The Locked Study', 'No Exit Clause', 'Echo Chamber'
+        ],
+        taglines: [
+          'Trust no memory. Question every alibi.', 'One clue remains before the clock hits zero.',
+          'The truth was buried deeper than the crime.', 'Everyone has a secret worth silencing.',
+          'Someone is watching every move you make.'
+        ],
+        palettes: [
+          ['#0F2129', '#070B0E', '#C9B26B'], ['#1B2026', '#07080A', '#D4AF37'],
+          ['#132329', '#06090B', '#9FC5D1'], ['#201B18', '#070709', '#D4AF37']
+        ],
+        particle: 'rain'
+      },
+      'Historical Fiction': {
+        titles: [
+          'Letters from Vienna', 'The Clockmaker’s Daughter', 'Autumn in Florence', 'Gilded Empires', 'Echoes of 1924',
+          'The Silk Merchant', 'Portrait of Grace', 'Harbor of Lanterns', 'Velvet Revolution', 'Heirloom Secrets',
+          'The Librarian of Prague', 'Whispers of Versailles', 'Train to Marseille', 'Chronicles of Amber', 'Winter at the Manor',
+          'Sovereign Ink', 'The Forgotten Waltz', 'Dust & Marble', 'Golden Passage', 'Tides of Empire'
+        ],
+        taglines: [
+          'History remembers empires. We remember the hearts.', 'One unsent letter could rewrite a century.',
+          'Amidst falling crowns, courage endured.', 'Timeless devotion forged in an age of change.',
+          'Echoes from the past still shape tomorrow.'
+        ],
+        palettes: [
+          ['#2B1F11', '#0F0B07', '#D4AF37'], ['#302214', '#0D0A08', '#E6CA6D'],
+          ['#241B12', '#0B0907', '#C9A255'], ['#291E18', '#0D0908', '#E6CA6D']
+        ],
+        particle: 'goldDust'
+      },
+      'Inspirational & Christian Fiction': {
+        titles: [
+          'Still Waters at Dawn', 'Grace in the Valley', 'The Quiet Promise', 'A Lantern for Tomorrow', 'Mercy’s Horizon',
+          'Footsteps in Gold', 'Renewed Spirit', 'Wings of Hope', 'Light After Winter', 'The Faithful Road',
+          'Morning Mercies', 'Restored Heart', 'Anchor in the Storm', 'Fields of Promise', 'Peace Unbroken',
+          'Walking Through Fire', 'Songs of Redemption', 'Abundant Morning', 'Everlasting Grace', 'Covenant of Light'
+        ],
+        taglines: [
+          'Even in the darkest valley, morning arrives.', 'Hope rises quietly where faith refuses to fade.',
+          'A journey of forgiveness, renewal, and light.', 'Grace meets you right where your strength ends.',
+          'When peace speaks, every storm grows still.'
+        ],
+        palettes: [
+          ['#24291A', '#0B0D09', '#E6CA6D'], ['#2C2415', '#0E0C08', '#F2DF95'],
+          ['#1E2720', '#090C0A', '#D4AF37'], ['#2A251B', '#0B0A08', '#E6CA6D']
+        ],
+        particle: 'rays'
+      }
+    };
+
+    const authorFirstNames = [
+      'Clara', 'Elena', 'Marcus', 'Julian', 'Sienna', 'Nolan', 'Amara', 'Lucas', 'Evelyn', 'Devon',
+      'Kiera', 'Adrian', 'Nadia', 'Sebastian', 'Maya', 'Victor', 'Hannah', 'Gabriel', 'Lydia', 'Darius'
+    ];
+    const authorLastNames = [
+      'Sterling', 'Vance', 'Moreau', 'Sinclair', 'Blackwood', 'Mercer', 'Thorne', 'Everett', 'Okafor', 'Adeyemi',
+      'Whitaker', 'Delgado', 'Sorensen', 'Kensington', 'Bennett', 'Holloway', 'Aldridge', 'Calloway', 'Reyes', 'Harlow'
+    ];
+
+    const trailersData = [];
+    let tIndex = 0;
+    const visualThemes = ['book', 'cartoon', 'human', 'kiss', 'love', 'marriage', 'ring', 'crown'];
+    GENRES.forEach((genre, gIdx) => {
+      const seed = genreSeeds[genre];
+      seed.titles.slice(0, 8).forEach((title, i) => {
+        const pal = seed.palettes[i % seed.palettes.length];
+        const duration = 15 + ((i + gIdx) % 6); // 15 to 20 seconds
+        // Assign a rich sequence of 3 illustrated scenes per trailer
+        const primaryScene = visualThemes[(i * 2 + gIdx) % visualThemes.length];
+        const secondaryScene = visualThemes[(i * 3 + gIdx + 2) % visualThemes.length];
+        const tertiaryScene = visualThemes[(i + gIdx + 4) % visualThemes.length];
+        trailersData.push({
+          id: `trailer-${++tIndex}`,
+          title,
+          author: `${authorFirstNames[(i + gIdx * 3) % authorFirstNames.length]} ${authorLastNames[(i * 2 + gIdx) % authorLastNames.length]}`,
+          genre,
+          tagline: seed.taglines[i % seed.taglines.length],
+          duration,
+          colors: pal,
+          particle: seed.particle,
+          cameraMode: i % 3, // 0: zoom-in, 1: zoom-out, 2: slow pan
+          scenes: [primaryScene, secondaryScene, tertiaryScene],
+          videoUrl: '' // Paste your real AI-generated .mp4 URL here
+        });
+      });
+    });
+
+    // ---------------------------------------------------------
+    // 2. WEB AUDIO API CAPTIVATING CINEMATIC SCORE (15-20s)
+    // ---------------------------------------------------------
+    let audioCtx = null;
+    let activeScoreNodes = [];
+
+    function stopAmbientScore() {
+      activeScoreNodes.forEach((node) => {
+        try { node.stop(); } catch (e) {}
+      });
+      activeScoreNodes = [];
+    }
+
+    function playAmbientChord(muted, genre, duration = 16) {
+      stopAmbientScore();
+      if (muted) return;
+      try {
+        if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        if (audioCtx.state === 'suspended') audioCtx.resume();
+        const now = audioCtx.currentTime;
+
+        // Genre-tailored cinematic chord progressions (4 evolving chords)
+        const progressions = genre.includes('Thriller')
+          ? [[110, 130.81, 164.81], [98, 123.47, 146.83], [103.83, 130.81, 155.56], [110, 130.81, 164.81]]
+          : genre.includes('Fantasy')
+          ? [[146.83, 220, 293.66], [130.81, 196, 261.63], [116.54, 174.61, 233.08], [130.81, 196, 261.63]]
+          : genre.includes('Inspirational')
+          ? [[174.61, 220, 261.63], [196, 246.94, 293.66], [164.81, 196, 246.94], [174.61, 220, 261.63]]
+          : [[130.81, 164.81, 196], [110, 130.81, 164.81], [146.83, 174.61, 220], [130.81, 164.81, 196]];
+
+        const chordLen = duration / progressions.length;
+
+        progressions.forEach((chord, cIdx) => {
+          const startT = now + cIdx * chordLen;
+          // Warm pad tones
+          chord.forEach((freq, fIdx) => {
+            const osc = audioCtx.createOscillator();
+            const gain = audioCtx.createGain();
+            osc.type = fIdx === 0 ? 'triangle' : 'sine';
+            osc.frequency.setValueAtTime(freq, startT);
+            gain.gain.setValueAtTime(0.0001, startT);
+            gain.gain.linearRampToValueAtTime(0.022 / chord.length, startT + 0.8);
+            gain.gain.exponentialRampToValueAtTime(0.0001, startT + chordLen + 0.4);
+            osc.connect(gain);
+            gain.connect(audioCtx.destination);
+            osc.start(startT);
+            osc.stop(startT + chordLen + 0.5);
+            activeScoreNodes.push(osc);
+          });
+
+          // Sparkling harp-like arpeggio notes over each chord
+          chord.forEach((freq, nIdx) => {
+            const arpT = startT + nIdx * 0.55;
+            const arpOsc = audioCtx.createOscillator();
+            const arpGain = audioCtx.createGain();
+            arpOsc.type = 'sine';
+            arpOsc.frequency.setValueAtTime(freq * 2, arpT);
+            arpGain.gain.setValueAtTime(0.0001, arpT);
+            arpGain.gain.linearRampToValueAtTime(0.015, arpT + 0.08);
+            arpGain.gain.exponentialRampToValueAtTime(0.0001, arpT + 1.8);
+            arpOsc.connect(arpGain);
+            arpGain.connect(audioCtx.destination);
+            arpOsc.start(arpT);
+            arpOsc.stop(arpT + 1.9);
+            activeScoreNodes.push(arpOsc);
+          });
+        });
+      } catch (e) {
+        // Ignore if audio context is blocked
+      }
+    }
+
+    // ---------------------------------------------------------
+    // 3. REUSABLE HTML5 CANVAS ANIMATED TRAILER ENGINE
+    // ---------------------------------------------------------
+    class TrailerAnimator {
+      constructor(canvas, opts = {}) {
+        this.canvas = canvas;
+        this.ctx = canvas ? canvas.getContext('2d') : null;
+        this.trailer = opts.trailer || trailersData[0];
+        this.playing = true;
+        this.muted = opts.muted !== undefined ? opts.muted : true;
+        this.elapsed = 0;
+        this.lastTs = 0;
+        this.rafId = null;
+        this.onProgress = opts.onProgress || (() => {});
+        this.onStateChange = opts.onStateChange || (() => {});
+        this.particles = this.createParticles(46);
+        this.resize();
+        window.addEventListener('resize', () => this.resize());
+      }
+
+      createParticles(count) {
+        return Array.from({ length: count }, (_, i) => ({
+          x: Math.random(),
+          y: Math.random(),
+          r: 1 + Math.random() * 2.8,
+          vx: (Math.random() - 0.5) * 0.025,
+          vy: (Math.random() - 0.5) * 0.04,
+          alpha: 0.25 + Math.random() * 0.65,
+          phase: i * 0.7
+        }));
+      }
+
+      resize() {
+        const rect = this.canvas.getBoundingClientRect();
+        if (rect.width === 0 || rect.height === 0) return;
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        this.canvas.width = Math.floor(rect.width * dpr);
+        this.canvas.height = Math.floor(rect.height * dpr);
+        this.ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        this.w = rect.width;
+        this.h = rect.height;
+      }
+
+      setTrailer(trailer, autoPlay = true) {
+        this.trailer = trailer;
+        this.elapsed = 0;
+        this.particles = this.createParticles(48);
+        this.playing = autoPlay;
+        this.lastTs = performance.now();
+        this.onStateChange(this.playing);
+        this.onProgress(0, this.trailer.duration);
+        if (autoPlay) playAmbientChord(this.muted, trailer.genre, trailer.duration);
+      }
+
+      togglePlay() {
+        if (this.elapsed >= this.trailer.duration) this.elapsed = 0;
+        this.playing = !this.playing;
+        this.lastTs = performance.now();
+        this.onStateChange(this.playing);
+        if (this.playing) playAmbientChord(this.muted, this.trailer.genre, this.trailer.duration);
+        else stopAmbientScore();
+      }
+
+      replay() {
+        this.elapsed = 0;
+        this.playing = true;
+        this.lastTs = performance.now();
+        this.onStateChange(true);
+        playAmbientChord(this.muted, this.trailer.genre, this.trailer.duration);
+      }
+
+      seek(ratio) {
+        this.elapsed = Math.max(0, Math.min(1, ratio)) * this.trailer.duration;
+        this.onProgress(this.elapsed, this.trailer.duration);
+        this.renderFrame();
+      }
+
+      start() {
+        this.lastTs = performance.now();
+        const loop = (ts) => {
+          const dt = Math.min((ts - this.lastTs) / 1000, 0.1);
+          this.lastTs = ts;
+          if (this.playing) {
+            this.elapsed += dt;
+            if (this.elapsed >= this.trailer.duration) {
+              this.elapsed = 0; // loop smoothly for continuous cinema feel
+              playAmbientChord(this.muted, this.trailer.genre, this.trailer.duration);
+            }
+            this.onProgress(this.elapsed, this.trailer.duration);
+          }
+          this.renderFrame();
+          this.rafId = requestAnimationFrame(loop);
+        };
+        this.rafId = requestAnimationFrame(loop);
+      }
+
+      stop() {
+        if (this.rafId) cancelAnimationFrame(this.rafId);
+        stopAmbientScore();
+      }
+
+      // Draw crisp illustrated cinematic scenes (Book, Cartoon, Love, Marriage, Ring, etc.)
+      drawIllustratedScene(ctx, sceneName, cx, cy, size, accent, alpha, t) {
+        if (alpha <= 0.01) return;
+        ctx.save();
+        ctx.globalAlpha = alpha;
+        ctx.translate(cx, cy + Math.sin(t * 1.4) * 5);
+        const s = size * (0.96 + Math.sin(t * 0.9) * 0.04);
+
+        // Soft ambient glow behind artwork
+        const glow = ctx.createRadialGradient(0, 0, s * 0.1, 0, 0, s * 1.4);
+        glow.addColorStop(0, `${accent}44`);
+        glow.addColorStop(1, 'rgba(0,0,0,0)');
+        ctx.fillStyle = glow;
+        ctx.beginPath();
+        ctx.arc(0, 0, s * 1.4, 0, Math.PI * 2);
+        ctx.fill();
+
+        ctx.strokeStyle = accent;
+        ctx.fillStyle = `${accent}22`;
+        ctx.lineWidth = Math.max(1.8, s * 0.032);
+        ctx.lineCap = 'round';
+        ctx.lineJoin = 'round';
+
+        if (sceneName === 'book') {
+          // Glowing Open Book with floating light rays
+          ctx.beginPath();
+          ctx.moveTo(0, s * 0.45);
+          ctx.quadraticCurveTo(-s * 0.45, s * 0.15, -s * 0.9, s * 0.3);
+          ctx.lineTo(-s * 0.85, -s * 0.32);
+          ctx.quadraticCurveTo(-s * 0.4, -s * 0.45, 0, -s * 0.1);
+          ctx.quadraticCurveTo(s * 0.4, -s * 0.45, s * 0.85, -s * 0.32);
+          ctx.lineTo(s * 0.9, s * 0.3);
+          ctx.quadraticCurveTo(s * 0.45, s * 0.15, 0, s * 0.45);
+          ctx.closePath();
+          ctx.fill();
+          ctx.stroke();
+          ctx.beginPath();
+          ctx.moveTo(0, -s * 0.1);
+          ctx.lineTo(0, s * 0.45);
+          ctx.stroke();
+          // Golden light beams rising from the pages
+          for (let i = -2; i <= 2; i++) {
+            ctx.beginPath();
+            ctx.moveTo(i * s * 0.12, -s * 0.18);
+            ctx.lineTo(i * s * 0.32, -s * 0.72);
+            ctx.strokeStyle = `${accent}66`;
+            ctx.stroke();
+          }
+        } else if (sceneName === 'cartoon') {
+          // Playful Children's Cartoon Character with smiling face, sun & cloud
+          ctx.strokeStyle = '#E6CA6D';
+          ctx.fillStyle = 'rgba(230,202,109,0.28)';
+          ctx.beginPath();
+          ctx.arc(-s * 0.42, -s * 0.34, s * 0.22, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.stroke();
+          // Cartoon mascot head
+          ctx.fillStyle = 'rgba(248,245,238,0.26)';
+          ctx.strokeStyle = '#F8F5EE';
+          ctx.beginPath();
+          ctx.arc(s * 0.08, s * 0.02, s * 0.34, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.stroke();
+          // Cute round ears
+          ctx.beginPath();
+          ctx.arc(-s * 0.16, -s * 0.24, s * 0.11, 0, Math.PI * 2);
+          ctx.arc(s * 0.32, -s * 0.24, s * 0.11, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.stroke();
+          // Smiling eyes & happy mouth
+          ctx.fillStyle = '#F8F5EE';
+          ctx.beginPath();
+          ctx.arc(-s * 0.04, -s * 0.03, s * 0.04, 0, Math.PI * 2);
+          ctx.arc(s * 0.20, -s * 0.03, s * 0.04, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.beginPath();
+          ctx.arc(s * 0.08, s * 0.08, s * 0.13, 0.15 * Math.PI, 0.85 * Math.PI);
+          ctx.stroke();
+        } else if (sceneName === 'human') {
+          // Cinematic Human Portrait Silhouette with soft rim light & talking pulse
+          const speakPulse = 0.04 + 0.03 * Math.sin(t * 9);
+          ctx.fillStyle = `${accent}30`;
+          ctx.strokeStyle = accent;
+          // Head
+          ctx.beginPath();
+          ctx.arc(0, -s * 0.26, s * 0.24, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.stroke();
+          // Shoulders
+          ctx.beginPath();
+          ctx.moveTo(-s * 0.56, s * 0.52);
+          ctx.quadraticCurveTo(-s * 0.52, s * 0.02, 0, s * 0.02);
+          ctx.quadraticCurveTo(s * 0.52, s * 0.02, s * 0.56, s * 0.52);
+          ctx.fill();
+          ctx.stroke();
+          // Subtle sound/dialogue wave beside portrait
+          ctx.strokeStyle = '#F8F5EE';
+          ctx.beginPath();
+          ctx.arc(s * 0.34, -s * 0.22, s * (0.12 + speakPulse), -0.5, 0.5);
+          ctx.stroke();
+          ctx.beginPath();
+          ctx.arc(s * 0.44, -s * 0.22, s * (0.18 + speakPulse), -0.5, 0.5);
+          ctx.stroke();
+        } else if (sceneName === 'kiss') {
+          // Romantic Couple Kissing Silhouette beneath a glowing heart
+          const lean = Math.sin(t * 1.6) * s * 0.025;
+          ctx.fillStyle = `${accent}2E`;
+          ctx.strokeStyle = '#F8F5EE';
+          // Left person leaning in
+          ctx.beginPath();
+          ctx.arc(-s * 0.16 + lean, -s * 0.12, s * 0.19, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.stroke();
+          ctx.beginPath();
+          ctx.moveTo(-s * 0.58, s * 0.48);
+          ctx.quadraticCurveTo(-s * 0.44, s * 0.06, -s * 0.12, s * 0.08);
+          ctx.lineTo(-s * 0.12, s * 0.48);
+          ctx.fill();
+          ctx.stroke();
+          // Right person leaning in
+          ctx.beginPath();
+          ctx.arc(s * 0.16 - lean, -s * 0.10, s * 0.18, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.stroke();
+          ctx.beginPath();
+          ctx.moveTo(s * 0.58, s * 0.48);
+          ctx.quadraticCurveTo(s * 0.44, s * 0.08, s * 0.12, s * 0.10);
+          ctx.lineTo(s * 0.12, s * 0.48);
+          ctx.fill();
+          ctx.stroke();
+          // Floating golden heart above them
+          ctx.save();
+          ctx.translate(0, -s * 0.52 + Math.sin(t * 2.4) * 4);
+          ctx.strokeStyle = '#E6CA6D';
+          ctx.fillStyle = 'rgba(224,122,140,0.45)';
+          const hs = s * 0.24;
+          ctx.beginPath();
+          ctx.moveTo(0, hs * 0.45);
+          ctx.bezierCurveTo(-hs * 0.9, -hs * 0.1, -hs * 0.55, -hs * 0.8, 0, -hs * 0.25);
+          ctx.bezierCurveTo(hs * 0.55, -hs * 0.8, hs * 0.9, -hs * 0.1, 0, hs * 0.45);
+          ctx.closePath();
+          ctx.fill();
+          ctx.stroke();
+          ctx.restore();
+        } else if (sceneName === 'love') {
+          // Intertwined Romantic Hearts
+          const drawHeart = (ox, oy, hs, color) => {
+            ctx.save();
+            ctx.translate(ox, oy);
+            ctx.strokeStyle = color;
+            ctx.fillStyle = `${color}28`;
+            ctx.beginPath();
+            ctx.moveTo(0, hs * 0.45);
+            ctx.bezierCurveTo(-hs * 0.9, -hs * 0.1, -hs * 0.55, -hs * 0.8, 0, -hs * 0.25);
+            ctx.bezierCurveTo(hs * 0.55, -hs * 0.8, hs * 0.9, -hs * 0.1, 0, hs * 0.45);
+            ctx.closePath();
+            ctx.fill();
+            ctx.stroke();
+            ctx.restore();
+          };
+          drawHeart(-s * 0.22, 0, s * 0.68, '#E6CA6D');
+          drawHeart(s * 0.24, s * 0.08, s * 0.58, '#E07A8C');
+        } else if (sceneName === 'marriage') {
+          // Wedding Floral Arch & Interlocking Bands
+          ctx.beginPath();
+          ctx.arc(0, s * 0.15, s * 0.68, Math.PI, 0);
+          ctx.lineTo(s * 0.68, s * 0.55);
+          ctx.moveTo(-s * 0.68, s * 0.15);
+          ctx.lineTo(-s * 0.68, s * 0.55);
+          ctx.stroke();
+          // Two interlocking wedding bands inside arch
+          ctx.lineWidth = Math.max(2.2, s * 0.045);
+          ctx.beginPath();
+          ctx.arc(-s * 0.18, s * 0.15, s * 0.26, 0, Math.PI * 2);
+          ctx.stroke();
+          ctx.strokeStyle = '#F8F5EE';
+          ctx.beginPath();
+          ctx.arc(s * 0.18, s * 0.15, s * 0.26, 0, Math.PI * 2);
+          ctx.stroke();
+        } else if (sceneName === 'ring') {
+          // Sparkling Diamond Engagement Ring
+          ctx.lineWidth = Math.max(2.4, s * 0.048);
+          ctx.beginPath();
+          ctx.arc(0, s * 0.18, s * 0.42, 0, Math.PI * 2);
+          ctx.stroke();
+          // Diamond crown
+          ctx.fillStyle = 'rgba(248,245,238,0.35)';
+          ctx.strokeStyle = '#F8F5EE';
+          ctx.lineWidth = Math.max(1.8, s * 0.03);
+          ctx.beginPath();
+          ctx.moveTo(0, -s * 0.18);
+          ctx.lineTo(-s * 0.28, -s * 0.48);
+          ctx.lineTo(-s * 0.14, -s * 0.66);
+          ctx.lineTo(s * 0.14, -s * 0.66);
+          ctx.lineTo(s * 0.28, -s * 0.48);
+          ctx.closePath();
+          ctx.fill();
+          ctx.stroke();
+          // Shimmer sparkle
+          const sp = 0.6 + 0.4 * Math.sin(t * 5);
+          ctx.strokeStyle = `rgba(230,202,109,${sp})`;
+          ctx.beginPath();
+          ctx.moveTo(s * 0.42, -s * 0.55); ctx.lineTo(s * 0.42, -s * 0.35);
+          ctx.moveTo(s * 0.32, -s * 0.45); ctx.lineTo(s * 0.52, -s * 0.45);
+          ctx.stroke();
+        } else if (sceneName === 'crown') {
+          // Royal Crown
+          ctx.beginPath();
+          ctx.moveTo(-s * 0.6, s * 0.32);
+          ctx.lineTo(-s * 0.72, -s * 0.28);
+          ctx.lineTo(-s * 0.3, s * 0.02);
+          ctx.lineTo(0, -s * 0.48);
+          ctx.lineTo(s * 0.3, s * 0.02);
+          ctx.lineTo(s * 0.72, -s * 0.28);
+          ctx.lineTo(s * 0.6, s * 0.32);
+          ctx.closePath();
+          ctx.fill();
+          ctx.stroke();
+        } else {
+          // Classic Cinema Star & Horizon Sunburst
+          ctx.beginPath();
+          ctx.arc(0, 0, s * 0.48, 0, Math.PI * 2);
+          ctx.stroke();
+          ctx.beginPath();
+          ctx.moveTo(0, -s * 0.68); ctx.lineTo(0, s * 0.68);
+          ctx.moveTo(-s * 0.68, 0); ctx.lineTo(s * 0.68, 0);
+          ctx.stroke();
+        }
+
+        ctx.restore();
+      }
+
+      renderFrame() {
+        const { ctx, w, h, trailer } = this;
+        if (!w || !h) return;
+        const p = Math.min(1, this.elapsed / trailer.duration);
+        const [c1, c2, accent] = trailer.colors;
+
+        ctx.save();
+        // Ken Burns background zoom/pan
+        const zoom = trailer.cameraMode === 1 ? 1.16 - p * 0.12 : 1.04 + p * 0.14;
+        const panX = trailer.cameraMode === 2 ? Math.sin(p * Math.PI) * 18 : 0;
+        ctx.translate(w / 2 + panX, h / 2);
+        ctx.scale(zoom, zoom);
+        ctx.translate(-w / 2, -h / 2);
+
+        const grad = ctx.createRadialGradient(w * 0.5, h * 0.42, w * 0.05, w * 0.5, h * 0.5, w * 0.72);
+        grad.addColorStop(0, c1);
+        grad.addColorStop(1, c2);
+        ctx.fillStyle = grad;
+        ctx.fillRect(0, 0, w, h);
+
+        // Atmospheric particles
+        this.particles.forEach((pt) => {
+          const t = this.elapsed;
+          if (trailer.particle === 'rain') {
+            const rx = ((pt.x + t * 0.08) % 1) * w;
+            const ry = ((pt.y + t * 0.58) % 1) * h;
+            ctx.strokeStyle = `rgba(212, 224, 232, ${pt.alpha * 0.28})`;
+            ctx.lineWidth = 1;
+            ctx.beginPath();
+            ctx.moveTo(rx, ry);
+            ctx.lineTo(rx - 4, ry + 18);
+            ctx.stroke();
+          } else if (trailer.particle === 'rays') {
+            const gx = pt.x * w;
+            const gy = ((pt.y - t * 0.025 + 10) % 1) * h;
+            ctx.fillStyle = `rgba(230, 202, 109, ${pt.alpha * 0.3})`;
+            ctx.beginPath();
+            ctx.arc(gx, gy, pt.r * 1.4, 0, Math.PI * 2);
+            ctx.fill();
+          } else if (trailer.particle === 'embers') {
+            const ex = ((pt.x + Math.sin(t + pt.phase) * 0.02 + 1) % 1) * w;
+            const ey = ((pt.y - t * 0.09 + 10) % 1) * h;
+            ctx.fillStyle = `rgba(230, 160, 75, ${pt.alpha * 0.7})`;
+            ctx.beginPath();
+            ctx.arc(ex, ey, pt.r, 0, Math.PI * 2);
+            ctx.fill();
+          } else {
+            const sx = ((pt.x + t * pt.vx + 10) % 1) * w;
+            const sy = ((pt.y - t * Math.abs(pt.vy) + 10) % 1) * h;
+            const twinkle = 0.4 + 0.6 * Math.sin(t * 2.5 + pt.phase);
+            ctx.fillStyle = trailer.particle === 'goldDust'
+              ? `rgba(212, 175, 55, ${pt.alpha * twinkle * 0.65})`
+              : `rgba(230, 202, 109, ${pt.alpha * twinkle * 0.75})`;
+            ctx.beginPath();
+            ctx.arc(sx, sy, pt.r * (trailer.particle === 'starlight' ? 0.9 : 1.1), 0, Math.PI * 2);
+            ctx.fill();
+          }
+        });
+
+        // Subtle golden geometric book-frame ring
+        ctx.strokeStyle = `${accent}26`;
+        ctx.lineWidth = 1;
+        ctx.beginPath();
+        ctx.arc(w / 2, h / 2, Math.min(w, h) * 0.36, 0, Math.PI * 2);
+        ctx.stroke();
+
+        ctx.restore();
+
+        // Dark cinema vignette
+        const vig = ctx.createRadialGradient(w / 2, h / 2, w * 0.2, w / 2, h / 2, w * 0.68);
+        vig.addColorStop(0, 'rgba(0,0,0,0)');
+        vig.addColorStop(1, 'rgba(7,7,9,0.72)');
+        ctx.fillStyle = vig;
+        ctx.fillRect(0, 0, w, h);
+        // Kinetic Typography Sequence across 15-20s with cross-fading illustrated scenes:
+        // Phase 1 (0.00 - 0.30): Scene 1 + Title Reveal
+        // Phase 2 (0.28 - 0.62): Scene 2 + Tagline Reveal
+        // Phase 3 (0.58 - 0.84): Scene 3 (Ring / Marriage / Love / Book)
+        // Phase 4 (0.80 - 1.00): End Card "OOpaul StoryFrame Studios"
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+
+        const smoothFade = (start, end) => {
+          if (p < start || p > end) return 0;
+          const dur = end - start;
+          const edge = dur * 0.2;
+          if (p < start + edge) return (p - start) / edge;
+          if (p > end - edge) return (end - p) / edge;
+          return 1;
+        };
+
+        const scenes = trailer.scenes || ['book', 'love', 'ring'];
+        const artSize = Math.min(w, h) * 0.2;
+        this.drawIllustratedScene(ctx, scenes[0], w / 2, h * 0.30, artSize, accent, smoothFade(0.0, 0.34), this.elapsed);
+        this.drawIllustratedScene(ctx, scenes[1], w / 2, h * 0.34, artSize * 1.1, accent, smoothFade(0.28, 0.64), this.elapsed);
+        this.drawIllustratedScene(ctx, scenes[2], w / 2, h * 0.42, artSize * 1.25, accent, smoothFade(0.58, 0.84), this.elapsed);
+
+        const titleAlpha = smoothFade(0.0, 0.34);
+        if (titleAlpha > 0.01) {
+          ctx.globalAlpha = titleAlpha;
+          ctx.fillStyle = accent;
+          ctx.font = `500 ${Math.max(10, Math.round(w * 0.015))}px "Plus Jakarta Sans", sans-serif`;
+          ctx.fillText(trailer.genre.toUpperCase(), w / 2, h * 0.56);
+
+          ctx.fillStyle = '#F8F5EE';
+          ctx.font = `600 ${Math.max(20, Math.round(w * 0.05))}px "Cinzel", Georgia, serif`;
+          ctx.fillText(trailer.title.toUpperCase(), w / 2, h * 0.66);
+
+          ctx.fillStyle = 'rgba(248, 245, 238, 0.72)';
+          ctx.font = `400 ${Math.max(11, Math.round(w * 0.018))}px "Cormorant Garamond", Georgia, serif`;
+          ctx.fillText(`A Novel by ${trailer.author}`, w / 2, h * 0.75);
+          ctx.globalAlpha = 1;
+        }
+
+        const tagAlpha = smoothFade(0.30, 0.64);
+        if (tagAlpha > 0.01) {
+          ctx.globalAlpha = tagAlpha;
+          ctx.fillStyle = '#F8F5EE';
+          ctx.font = `italic 500 ${Math.max(15, Math.round(w * 0.03))}px "Cormorant Garamond", Georgia, serif`;
+          this.wrapText(ctx, `“${trailer.tagline}”`, w / 2, h * 0.64, w * 0.76, Math.max(22, w * 0.04));
+          ctx.globalAlpha = 1;
+        }
+
+        const endAlpha = smoothFade(0.80, 1.0);
+        if (endAlpha > 0.01) {
+          ctx.globalAlpha = endAlpha;
+          ctx.fillStyle = accent;
+          ctx.font = `500 ${Math.max(10, Math.round(w * 0.014))}px "Plus Jakarta Sans", sans-serif`;
+          ctx.fillText('COMING SOON', w / 2, h * 0.40);
+
+          ctx.fillStyle = '#F8F5EE';
+          ctx.font = `600 ${Math.max(16, Math.round(w * 0.034))}px "Cinzel", Georgia, serif`;
+          ctx.fillText('OOPAUL STORYFRAME STUDIOS', w / 2, h * 0.50);
+
+          ctx.fillStyle = 'rgba(248, 245, 238, 0.65)';
+          ctx.font = `400 ${Math.max(10, Math.round(w * 0.015))}px "Plus Jakarta Sans", sans-serif`;
+          ctx.fillText('Every Story Deserves a Cinematic Experience.', w / 2, h * 0.585);
+          ctx.globalAlpha = 1;
+        }
+      }
+
+      wrapText(ctx, text, x, y, maxWidth, lineHeight) {
+        const words = text.split(' ');
+        let line = '';
+        const lines = [];
+        for (let n = 0; n < words.length; n++) {
+          const testLine = line + words[n] + ' ';
+          if (ctx.measureText(testLine).width > maxWidth && n > 0) {
+            lines.push(line.trim());
+            line = words[n] + ' ';
+          } else {
+            line = testLine;
+          }
+        }
+        lines.push(line.trim());
+        const startY = y - ((lines.length - 1) * lineHeight) / 2;
+        lines.forEach((l, i) => ctx.fillText(l, x, startY + i * lineHeight));
+      }
+    }
+
+    function formatTime(sec) {
+      const s = Math.max(0, Math.floor(sec));
+      return `0:${s < 10 ? '0' : ''}${s}`;
+    }
+
+    // ---------------------------------------------------------
+    // 4. FEATURED INLINE PLAYER INIT
+    // ---------------------------------------------------------
+    const featuredCanvas = document.getElementById('featured-canvas');
+    const featuredTime = document.getElementById('featured-time');
+    const featuredScrubber = document.getElementById('featured-scrubber');
+    const featuredMetaLabel = document.getElementById('featured-meta-label');
+    const featuredIconPlay = document.getElementById('featured-icon-play');
+    const featuredIconPause = document.getElementById('featured-icon-pause');
+    const featuredIconMuted = document.getElementById('featured-icon-muted');
+    const featuredIconSound = document.getElementById('featured-icon-sound');
+
+    const featuredTrailer = trailersData.find((t) => t.title === 'Crown of Eclipse') || trailersData[0];
+    let featuredAnimator = null;
+    if (featuredCanvas) {
+      featuredAnimator = new TrailerAnimator(featuredCanvas, {
+        trailer: featuredTrailer,
+        onProgress: (el, dur) => {
+          if (featuredTime) featuredTime.textContent = `${formatTime(el)} / ${formatTime(dur)}`;
+          if (featuredScrubber) featuredScrubber.value = Math.round((el / dur) * 1000);
+        },
+        onStateChange: (playing) => {
+          if (featuredIconPause) featuredIconPause.classList.toggle('hidden', !playing);
+          if (featuredIconPlay) featuredIconPlay.classList.toggle('hidden', playing);
+        }
+      });
+      if (featuredMetaLabel) featuredMetaLabel.textContent = `${featuredTrailer.genre} • ${formatTime(featuredTrailer.duration)}`;
+      featuredAnimator.start();
+    }
+
+    document.getElementById('featured-play-btn')?.addEventListener('click', () => featuredAnimator?.togglePlay());
+    document.getElementById('featured-replay-btn')?.addEventListener('click', () => featuredAnimator?.replay());
+    document.getElementById('featured-mute-btn')?.addEventListener('click', () => {
+      if (!featuredAnimator) return;
+      featuredAnimator.muted = !featuredAnimator.muted;
+      featuredIconMuted?.classList.toggle('hidden', !featuredAnimator.muted);
+      featuredIconSound?.classList.toggle('hidden', featuredAnimator.muted);
+      if (!featuredAnimator.muted) playAmbientChord(false, featuredAnimator.trailer.genre, featuredAnimator.trailer.duration);
+      else stopAmbientScore();
+    });
+    featuredScrubber?.addEventListener('input', (e) => featuredAnimator?.seek(Number(e.target.value) / 1000));
+    document.getElementById('featured-open-modal-btn')?.addEventListener('click', () => openTrailerModal(featuredTrailer.id));
+    let activeGenre = 'All';
+    let searchTerm = '';
+    let visibleTrailersCount = 12;
+
+    const filtersEl = document.getElementById('portfolio-filters');
+    const portfolioGridEl = document.getElementById('portfolio-grid');
+    const countLabelEl = document.getElementById('portfolio-count-label');
+    const loadMoreBtn = document.getElementById('portfolio-load-more');
+    const remainingBadge = document.getElementById('portfolio-remaining-badge');
+    const searchInput = document.getElementById('portfolio-search');
+
+    const filterCategories = [{ label: 'All (40)', value: 'All' }, ...GENRES.map((g) => ({ label: `${g.split(' & ')[0]} (8)`, value: g }))];
+
+    filterCategories.forEach((cat) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.textContent = cat.label;
+      btn.dataset.value = cat.value;
+      btn.className = `filter-pill px-3.5 py-2 rounded-full border border-gold-subtle text-xs text-ivory-muted hover:text-ivory hover:border-gold transition-all ${cat.value === 'All' ? 'active' : ''}`;
+      btn.addEventListener('click', () => {
+        activeGenre = cat.value;
+        visibleTrailersCount = 12;
+        filtersEl.querySelectorAll('.filter-pill').forEach((p) => p.classList.toggle('active', p.dataset.value === activeGenre));
+        renderPortfolio();
+      });
+      filtersEl.appendChild(btn);
+    });
+
+    searchInput.addEventListener('input', (e) => {
+      searchTerm = e.target.value.trim().toLowerCase();
+      visibleTrailersCount = 12;
+      renderPortfolio();
+    });
+
+    function getFilteredTrailers() {
+      return trailersData.filter((t) => {
+        const matchesGenre = activeGenre === 'All' || t.genre === activeGenre;
+        const matchesSearch = !searchTerm
+          || t.title.toLowerCase().includes(searchTerm)
+          || t.author.toLowerCase().includes(searchTerm)
+          || t.genre.toLowerCase().includes(searchTerm)
+          || t.tagline.toLowerCase().includes(searchTerm);
+        return matchesGenre && matchesSearch;
+      });
+    }
+
+    function renderPortfolio() {
+      const filtered = getFilteredTrailers();
+      const slice = filtered.slice(0, visibleTrailersCount);
+      portfolioGridEl.innerHTML = '';
+
+      // Inline SVG visual badge matching each trailer's primary scene theme
+      const sceneSvgMap = {
+        book: `<svg viewBox="0 0 64 64" class="w-16 h-16 drop-shadow-lg" fill="none"><path d="M32 48C22 40 12 40 6 44V16C12 12 22 12 32 20C42 12 52 12 58 16V44C52 40 42 40 32 48Z" fill="rgba(230,202,109,0.28)" stroke="#E6CA6D" stroke-width="2.2" stroke-linejoin="round"/><line x1="32" y1="20" x2="32" y2="48" stroke="#E6CA6D" stroke-width="2"/></svg>`,
+        cartoon: `<svg viewBox="0 0 64 64" class="w-16 h-16 drop-shadow-lg" fill="none"><circle cx="18" cy="18" r="8" fill="rgba(230,202,109,0.35)" stroke="#E6CA6D" stroke-width="2"/><circle cx="36" cy="36" r="16" fill="rgba(248,245,238,0.28)" stroke="#F8F5EE" stroke-width="2.2"/><circle cx="24" cy="23" r="5" fill="rgba(248,245,238,0.28)" stroke="#F8F5EE" stroke-width="2"/><circle cx="48" cy="23" r="5" fill="rgba(248,245,238,0.28)" stroke="#F8F5EE" stroke-width="2"/><circle cx="30" cy="33" r="2.2" fill="#F8F5EE"/><circle cx="42" cy="33" r="2.2" fill="#F8F5EE"/><path d="M30 41C33 45 39 45 42 41" stroke="#E6CA6D" stroke-width="2.4" stroke-linecap="round"/></svg>`,
+        human: `<svg viewBox="0 0 64 64" class="w-16 h-16 drop-shadow-lg" fill="none"><circle cx="30" cy="21" r="11" fill="rgba(230,202,109,0.32)" stroke="#E6CA6D" stroke-width="2.2"/><path d="M10 54C12 39 20 34 30 34C40 34 48 39 50 54" fill="rgba(230,202,109,0.22)" stroke="#E6CA6D" stroke-width="2.2"/><path d="M46 18C49 21 49 25 46 28" stroke="#F8F5EE" stroke-width="2" stroke-linecap="round"/><path d="M51 14C56 19 56 27 51 32" stroke="#F8F5EE" stroke-width="2" stroke-linecap="round"/></svg>`,
+        kiss: `<svg viewBox="0 0 64 64" class="w-16 h-16 drop-shadow-lg" fill="none"><path d="M32 22C26 14 16 18 22 26L32 34L42 26C48 18 38 14 32 22Z" fill="rgba(224,122,140,0.6)" stroke="#E6CA6D" stroke-width="1.8"/><circle cx="22" cy="34" r="7" fill="rgba(248,245,238,0.28)" stroke="#F8F5EE" stroke-width="2"/><circle cx="42" cy="34" r="7" fill="rgba(248,245,238,0.28)" stroke="#F8F5EE" stroke-width="2"/><path d="M10 54C12 44 19 42 26 44V54" fill="rgba(230,202,109,0.22)" stroke="#F8F5EE" stroke-width="2"/><path d="M54 54C52 44 45 42 38 44V54" fill="rgba(230,202,109,0.22)" stroke="#F8F5EE" stroke-width="2"/></svg>`,
+        love: `<svg viewBox="0 0 64 64" class="w-16 h-16 drop-shadow-lg" fill="none"><path d="M26 48C12 36 8 24 16 18C22 14 26 20 26 22C26 20 30 14 36 18C44 24 40 36 26 48Z" fill="rgba(224,122,140,0.45)" stroke="#E6CA6D" stroke-width="2.2"/><path d="M40 50C30 42 28 32 34 28C38 25 40 30 40 32C40 30 42 25 46 28C52 32 50 42 40 50Z" fill="rgba(230,202,109,0.38)" stroke="#F8F5EE" stroke-width="1.8"/></svg>`,
+        marriage: `<svg viewBox="0 0 64 64" class="w-16 h-16 drop-shadow-lg" fill="none"><path d="M12 52V28C12 16 21 8 32 8C43 8 52 16 52 28V52" stroke="#E6CA6D" stroke-width="2.4" stroke-linecap="round"/><circle cx="26" cy="36" r="10" stroke="#E6CA6D" stroke-width="2.6"/><circle cx="38" cy="36" r="10" stroke="#F8F5EE" stroke-width="2.4"/></svg>`,
+        ring: `<svg viewBox="0 0 64 64" class="w-16 h-16 drop-shadow-lg" fill="none"><circle cx="32" cy="38" r="16" stroke="#E6CA6D" stroke-width="3"/><polygon points="32,24 22,14 27,8 37,8 42,14" fill="rgba(248,245,238,0.45)" stroke="#F8F5EE" stroke-width="2"/><path d="M48 10V18M44 14H52" stroke="#E6CA6D" stroke-width="2" stroke-linecap="round"/></svg>`,
+        crown: `<svg viewBox="0 0 64 64" class="w-16 h-16 drop-shadow-lg" fill="none"><polygon points="10,46 6,20 22,32 32,12 42,32 58,20 54,46" fill="rgba(230,202,109,0.32)" stroke="#E6CA6D" stroke-width="2.2" stroke-linejoin="round"/></svg>`
+      };
+
+      slice.forEach((item) => {
+        const primary = (item.scenes && item.scenes[0]) || 'book';
+        const sceneLabel = primary.charAt(0).toUpperCase() + primary.slice(1);
+        const card = document.createElement('article');
+        card.className = 'group rounded-2xl overflow-hidden border border-gold-subtle bg-midnight-900/80 hover:border-gold hover:shadow-gold-glow transition-all duration-300 cursor-pointer flex flex-col justify-between';
+        card.innerHTML = `
+          <div>
+            <div class="relative aspect-[16/10] p-5 flex flex-col justify-between border-b border-white/5 overflow-hidden" style="background: radial-gradient(circle at 30% 28%, ${item.colors[0]}, ${item.colors[1]});">
+              <!-- Prominent Illustrated Scene Artwork -->
+              <div class="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 opacity-90 group-hover:scale-110 transition-transform duration-500">
+                ${sceneSvgMap[primary] || sceneSvgMap.book}
+              </div>
+              <div class="flex items-center justify-between gap-2 relative z-10">
+                <span class="px-2.5 py-0.5 rounded-full bg-midnight-950/85 border border-gold-subtle text-[10px] uppercase tracking-[0.16em] text-gold-light">${sceneLabel} &bull; ${formatTime(item.duration)}</span>
+                <span class="w-9 h-9 rounded-full bg-gold text-midnight-950 flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
+                  <svg class="w-4 h-4 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                </span>
+              </div>
+              <div class="relative z-10 max-w-[74%]">
+                <span class="block text-[10px] uppercase tracking-[0.2em] text-ivory-muted/90 mb-1 truncate">${item.genre}</span>
+                <h3 class="font-display text-lg sm:text-xl text-ivory tracking-[0.04em] group-hover:text-gold-light transition-colors truncate">${item.title}</h3>
+                <span class="text-[11px] text-ivory-muted/80">by ${item.author}</span>
+              </div>
+            </div>
+            <div class="p-5">
+              <p class="text-xs sm:text-sm text-ivory-muted font-light italic leading-relaxed line-clamp-2">&ldquo;${item.tagline}&rdquo;</p>
+            </div>
+          </div>
+          <div class="px-5 pb-5 pt-1 flex items-center justify-between text-[11px] text-gold-light uppercase tracking-[0.16em]">
+            <span>Watch With Sound</span>
+            <span aria-hidden="true">&rarr;</span>
+          </div>
+        `;
+        card.addEventListener('click', () => openTrailerModal(item.id));
+        portfolioGridEl.appendChild(card);
+      });
+
+      countLabelEl.textContent = `Showing ${slice.length} of ${filtered.length} Animated Trailers`;
+      const remaining = filtered.length - slice.length;
+      loadMoreBtn.classList.toggle('hidden', remaining <= 0);
+      remainingBadge.textContent = `+${remaining}`;
+    }
+
+    loadMoreBtn.addEventListener('click', () => {
+      visibleTrailersCount += 12;
+      renderPortfolio();
+    });
+
+    renderPortfolio();
+
+    // ---------------------------------------------------------
+    // 5B. 100 LIVE TIKTOK STYLE REFERENCES SHOWCASE
+    // ---------------------------------------------------------
+    const TIKTOK_CATEGORIES = [
+      'Romance & Love',
+      'Marriage & Vows',
+      'Children & Cartoon',
+      'Fantasy & Romantasy',
+      'Thriller & Mystery',
+      'Faith & Inspirational'
+    ];
+
+    const featuredTikTokRefs = [
+      {
+        handle: '@motion.chapters',
+        category: 'Fantasy & Romantasy',
+        title: 'Cinematic Chapter Pacing',
+        desc: 'Atmospheric book-trailer storytelling and smooth visual transitions.',
+        url: 'https://www.tiktok.com/@motion.chapters/video/7541368641405685013',
+        featured: true
+      },
+      {
+        handle: '@sloane_neveah',
+        category: 'Romance & Love',
+        title: 'Expressive Romantic Hook',
+        desc: 'Dramatic romantic mood, emotional tension, and captivating dialogue cues.',
+        url: 'https://www.tiktok.com/@sloane_neveah/video/7714835250005806350',
+        featured: true
+      },
+      {
+        handle: '@kingdom.light.media',
+        category: 'Faith & Inspirational',
+        title: 'Warm Faith-Based Visuals',
+        desc: 'Inspirational visual direction with golden lighting and uplifting tone.',
+        url: 'https://www.tiktok.com/@kingdom.light.media/video/7717121983636393229',
+        featured: true
+      },
+      {
+        handle: '@nikkijacquette',
+        category: 'Romance & Love',
+        title: 'Character-Focused Reel',
+        desc: 'Engaging character-led storytelling built to hook scrolling readers.',
+        url: 'https://www.tiktok.com/@nikkijacquette/video/7686488849102425357',
+        featured: true
+      }
+    ];
+
+    const tikTokStylePrompts = {
+      'Romance & Love': [
+        'Slow-motion rain kiss & piano swell',
+        'Forbidden glances across a ballroom',
+        'Candlelit love letter voiceover reel',
+        'Enemies-to-lovers dramatic teaser',
+        'Sunset rooftop embrace aesthetic',
+        'Whispered vow & golden bokeh cut'
+      ],
+      'Marriage & Vows': [
+        'Wedding arch floral reveal & strings',
+        'Diamond ring macro sparkle teaser',
+        'Eternal vows spoken over soft harp',
+        'Bride & groom silhouette slow fade',
+        'Golden-hour reception romance reel',
+        'Two rings interlocking title card'
+      ],
+      'Children & Cartoon': [
+        'Bright Pixar-style forest adventure',
+        'Talking animal friends bedtime teaser',
+        'Magical flying book cartoon intro',
+        'Smiling sun & rainbow storybook cut',
+        'Playful bouncy music picture-book reel',
+        'Enchanted treehouse character reveal'
+      ],
+      'Fantasy & Romantasy': [
+        'Glowing crown & eclipse sky teaser',
+        'Starlight court ballroom magic cut',
+        'Dragon embers & epic choir rise',
+        'Silver sword mist reveal trailer',
+        'Cursed kingdom portal animation',
+        'Moonlit fae wings cinematic reel'
+      ],
+      'Thriller & Mystery': [
+        'Rain-slick alley shadow chase cut',
+        'Ticking clock cipher suspense teaser',
+        'Redacted file flash-frame hook',
+        'Shattered glass cold-case reveal',
+        'Midnight fog lighthouse mystery',
+        'Heartbeat bass drop plot-twist reel'
+      ],
+      'Faith & Inspirational': [
+        'Golden sunrise over still waters',
+        'Lantern glow hope & grace teaser',
+        'Open Bible light-ray reveal cut',
+        'Calm acoustic prayer-journal reel',
+        'Restored heart sunrise timelapse',
+        'Uplifting morning mercies montage'
+      ]
+    };
+
+    const tiktokRefsData = [...featuredTikTokRefs];
+    let refCounter = featuredTikTokRefs.length;
+    while (tiktokRefsData.length < 100) {
+      const cat = TIKTOK_CATEGORIES[refCounter % TIKTOK_CATEGORIES.length];
+      const prompts = tikTokStylePrompts[cat];
+      const title = prompts[refCounter % prompts.length];
+      const searchQuery = encodeURIComponent(`AI book trailer ${cat} ${title} trending`);
+      tiktokRefsData.push({
+        handle: `Style Ref #${String(refCounter + 1).padStart(3, '0')}`,
+        category: cat,
+        title,
+        desc: `Latest trending ${cat.toLowerCase()} AI trailer pacing, sound energy, and visual hook inspiration.`,
+        url: `https://www.tiktok.com/search/video?q=${searchQuery}`,
+        featured: false
+      });
+      refCounter++;
+    }
+
+    let activeTikTokCat = 'All';
+    let visibleTikTokCount = 12;
+    const tiktokFiltersEl = document.getElementById('tiktok-filters');
+    const tiktokGridEl = document.getElementById('tiktok-grid');
+    const tiktokCountLabel = document.getElementById('tiktok-count-label');
+    const tiktokLoadMoreBtn = document.getElementById('tiktok-load-more');
+    const tiktokRemainingBadge = document.getElementById('tiktok-remaining-badge');
+
+    if (tiktokFiltersEl && tiktokGridEl) {
+      [{ label: 'All (100)', value: 'All' }, ...TIKTOK_CATEGORIES.map((c) => ({ label: c, value: c }))].forEach((cat) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.textContent = cat.label;
+        btn.dataset.value = cat.value;
+        btn.className = `filter-pill px-3 py-1.5 rounded-full border border-gold-subtle text-[11px] text-ivory-muted hover:text-ivory hover:border-gold transition-all ${cat.value === 'All' ? 'active' : ''}`;
+        btn.addEventListener('click', () => {
+          activeTikTokCat = cat.value;
+          visibleTikTokCount = 12;
+          tiktokFiltersEl.querySelectorAll('.filter-pill').forEach((p) => p.classList.toggle('active', p.dataset.value === activeTikTokCat));
+          renderTikTokRefs();
+        });
+        tiktokFiltersEl.appendChild(btn);
+      });
+
+      function renderTikTokRefs() {
+        const filtered = activeTikTokCat === 'All'
+          ? tiktokRefsData
+          : tiktokRefsData.filter((r) => r.category === activeTikTokCat);
+        const slice = filtered.slice(0, visibleTikTokCount);
+        tiktokGridEl.innerHTML = '';
+
+        const catVisuals = {
+          'Romance & Love': { grad: 'linear-gradient(135deg, #3A1020 0%, #14080E 100%)', icon: 'M12 21s-7-4.4-9.3-8.6C.8 8.9 3 5 6.8 5c2.1 0 3.7 1.1 5.2 2.8C13.5 6.1 15.1 5 17.2 5 21 5 23.2 8.9 21.3 12.4 19 16.6 12 21 12 21z' },
+          'Marriage & Vows': { grad: 'linear-gradient(135deg, #2D2312 0%, #110D08 100%)', icon: 'M12 3l3 5-3 3-3-3 3-5zm-4 11a4 4 0 108 0 4 4 0 00-8 0z' },
+          'Children & Cartoon': { grad: 'linear-gradient(135deg, #1E2942 0%, #0D111C 100%)', icon: 'M12 2l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 15.4 6.8 18.1l1-5.8-4.3-4.1 5.9-.9L12 2z' },
+          'Fantasy & Romantasy': { grad: 'linear-gradient(135deg, #241442 0%, #0B0816 100%)', icon: 'M4 18l-1-9 5.5 4L12 5l3.5 8L21 9l-1 9H4z' },
+          'Thriller & Mystery': { grad: 'linear-gradient(135deg, #11242C 0%, #070B0E 100%)', icon: 'M12 3a9 9 0 109 9 9 9 0 00-9-9zm0 5v4l3 2' },
+          'Faith & Inspirational': { grad: 'linear-gradient(135deg, #2A2516 0%, #0E0C08 100%)', icon: 'M12 2v6m0 8v6M4.9 4.9l4.2 4.2m5.8 5.8l4.2 4.2M2 12h6m8 0h6' }
+        };
+
+        slice.forEach((ref) => {
+          const vis = catVisuals[ref.category] || catVisuals['Romance & Love'];
+          const card = document.createElement('article');
+          card.className = 'group rounded-2xl border border-gold-subtle bg-midnight-900/90 overflow-hidden flex flex-col justify-between hover:border-gold hover:shadow-gold-glow transition-all duration-300';
+          card.innerHTML = `
+            <div>
+              <!-- Cinematic 16:9 Movie-Poster Preview Stage -->
+              <a href="${ref.url}" target="_blank" rel="noopener noreferrer" class="relative block aspect-video w-full overflow-hidden border-b border-white/10" style="background: ${vis.grad};">
+                <!-- Subtle cinema letterbox bars -->
+                <div class="pointer-events-none absolute inset-x-0 top-0 h-2.5 bg-black/55"></div>
+                <div class="pointer-events-none absolute inset-x-0 bottom-0 h-2.5 bg-black/55"></div>
+                <!-- Ambient gold spotlight -->
+                <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_50%_40%,rgba(230,202,109,0.22),transparent_68%)] opacity-80 group-hover:opacity-100 transition-opacity"></div>
+                <!-- Category icon watermark -->
+                <svg class="pointer-events-none absolute right-3 bottom-3 w-12 h-12 text-gold-light/20 group-hover:scale-110 transition-transform duration-500" fill="none" stroke="currentColor" stroke-width="1.4" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="${vis.icon}" />
+                </svg>
+                <!-- Center Play Button -->
+                <div class="absolute inset-0 flex items-center justify-center">
+                  <span class="w-12 h-12 rounded-full bg-gold/95 text-midnight-950 flex items-center justify-center shadow-gold-strong group-hover:scale-110 transition-transform duration-300">
+                    <svg class="w-5 h-5 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                  </span>
+                </div>
+                <!-- Top Badges -->
+                <div class="absolute top-3.5 left-3 right-3 flex items-center justify-between gap-2">
+                  <span class="px-2.5 py-0.5 rounded-full bg-midnight-950/80 border border-gold-subtle text-[9px] uppercase tracking-[0.14em] text-gold-light truncate">${ref.category}</span>
+                  ${ref.featured ? '<span class="px-2 py-0.5 rounded-full bg-gold text-midnight-950 text-[9px] font-semibold uppercase tracking-[0.14em]">Featured</span>' : ''}
+                </div>
+              </a>
+
+              <!-- Card Details -->
+              <div class="p-5">
+                <h4 class="font-display text-sm sm:text-base text-ivory group-hover:text-gold-light transition-colors mb-1 truncate">${ref.handle}</h4>
+                <p class="text-xs text-gold-light/90 font-medium mb-2">${ref.title}</p>
+                <p class="text-xs text-ivory-muted font-light leading-relaxed line-clamp-2">${ref.desc}</p>
+              </div>
+            </div>
+
+            <div class="px-5 pb-5">
+              <a href="${ref.url}" target="_blank" rel="noopener noreferrer"
+                class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-full bg-gradient-to-r from-gold-dark via-gold to-gold-light text-midnight-950 text-[11px] font-semibold uppercase tracking-[0.14em] hover:shadow-gold-glow transition-all">
+                <span>${ref.featured ? 'Watch on TikTok' : 'Explore on TikTok'}</span>
+                <span aria-hidden="true">&nearr;</span>
+              </a>
+            </div>
+          `;
+          tiktokGridEl.appendChild(card);
+        });
+
+        if (tiktokCountLabel) tiktokCountLabel.textContent = `Showing ${slice.length} of ${filtered.length} Style References`;
+        const remaining = filtered.length - slice.length;
+        if (tiktokLoadMoreBtn) tiktokLoadMoreBtn.classList.toggle('hidden', remaining <= 0);
+        if (tiktokRemainingBadge) tiktokRemainingBadge.textContent = `+${remaining}`;
+      }
+
+      tiktokLoadMoreBtn?.addEventListener('click', () => {
+        visibleTikTokCount += 12;
+        renderTikTokRefs();
+      });
+
+      renderTikTokRefs();
+    }
+
+    // ---------------------------------------------------------
+    // 6. THEATER MODAL CONTROLLER
+    // ---------------------------------------------------------
+    const modal = document.getElementById('trailer-modal');
+    const modalCanvas = document.getElementById('modal-canvas');
+    const modalTitle = document.getElementById('modal-trailer-title');
+    const modalGenre = document.getElementById('modal-trailer-genre');
+    const modalElapsed = document.getElementById('modal-time-elapsed');
+    const modalDuration = document.getElementById('modal-time-duration');
+    const modalScrubber = document.getElementById('modal-scrubber');
+    const modalIconPlay = document.getElementById('modal-icon-play');
+    const modalIconPause = document.getElementById('modal-icon-pause');
+    const modalIconMuted = document.getElementById('modal-icon-muted');
+    const modalIconSound = document.getElementById('modal-icon-sound');
+
+    let currentModalIdx = 0;
+    let modalAnimator = null;
+
+    function openTrailerModal(id) {
+      const idx = trailersData.findIndex((t) => t.id === id);
+      currentModalIdx = idx >= 0 ? idx : 0;
+      const trailer = trailersData[currentModalIdx];
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+
+      modalTitle.textContent = trailer.title;
+      modalGenre.textContent = `${trailer.genre} • by ${trailer.author}`;
+      modalDuration.textContent = formatTime(trailer.duration);
+
+      if (!modalAnimator) {
+        modalAnimator = new TrailerAnimator(modalCanvas, {
+          trailer,
+          muted: false,
+          onProgress: (el, dur) => {
+            modalElapsed.textContent = formatTime(el);
+            modalDuration.textContent = formatTime(dur);
+            modalScrubber.value = Math.round((el / dur) * 1000);
+          },
+          onStateChange: (playing) => {
+            modalIconPause.classList.toggle('hidden', !playing);
+            modalIconPlay.classList.toggle('hidden', playing);
+          }
+        });
+        modalIconMuted.classList.add('hidden');
+        modalIconSound.classList.remove('hidden');
+        modalAnimator.start();
+        playAmbientChord(false, trailer.genre, trailer.duration);
+      } else {
+        modalAnimator.muted = false;
+        modalIconMuted.classList.add('hidden');
+        modalIconSound.classList.remove('hidden');
+        modalAnimator.resize();
+        modalAnimator.setTrailer(trailer, true);
+      }
+      modalAnimator.resize();
+    }
+
+    function closeTrailerModal() {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+      if (modalAnimator) modalAnimator.playing = false;
+      stopAmbientScore();
+    }
+
+    document.getElementById('modal-close-btn').addEventListener('click', closeTrailerModal);
+    modal.addEventListener('click', (e) => { if (e.target === modal) closeTrailerModal(); });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !modal.classList.contains('hidden')) closeTrailerModal();
+    });
+    document.getElementById('modal-play-btn').addEventListener('click', () => modalAnimator && modalAnimator.togglePlay());
+    document.getElementById('modal-replay-btn').addEventListener('click', () => modalAnimator && modalAnimator.replay());
+    document.getElementById('modal-mute-btn').addEventListener('click', () => {
+      if (!modalAnimator) return;
+      modalAnimator.muted = !modalAnimator.muted;
+      modalIconMuted.classList.toggle('hidden', !modalAnimator.muted);
+      modalIconSound.classList.toggle('hidden', modalAnimator.muted);
+      if (!modalAnimator.muted) playAmbientChord(false, modalAnimator.trailer.genre, modalAnimator.trailer.duration);
+      else stopAmbientScore();
+    });
+    document.getElementById('modal-play-btn').addEventListener('click', () => modalAnimator && modalAnimator.togglePlay());
+    document.getElementById('modal-replay-btn').addEventListener('click', () => modalAnimator && modalAnimator.replay());
+    document.getElementById('modal-mute-btn').addEventListener('click', () => {
+      if (!modalAnimator) return;
+      modalAnimator.muted = !modalAnimator.muted;
+      modalIconMuted.classList.toggle('hidden', !modalAnimator.muted);
+      modalIconSound.classList.toggle('hidden', modalAnimator.muted);
+      if (!modalAnimator.muted) playAmbientChord(false, modalAnimator.trailer.genre);
+    });
+    modalScrubber.addEventListener('input', (e) => modalAnimator && modalAnimator.seek(Number(e.target.value) / 1000));
+    document.getElementById('modal-prev-btn').addEventListener('click', () => {
+      currentModalIdx = (currentModalIdx - 1 + trailersData.length) % trailersData.length;
+      openTrailerModal(trailersData[currentModalIdx].id);
+    });
+    document.getElementById('modal-next-btn').addEventListener('click', () => {
+      currentModalIdx = (currentModalIdx + 1) % trailersData.length;
+      openTrailerModal(trailersData[currentModalIdx].id);
+    });
+    document.getElementById('modal-fullscreen-btn').addEventListener('click', () => {
+      const wrap = document.getElementById('modal-fullscreen-wrap');
+      if (!document.fullscreenElement) {
+        if (wrap.requestFullscreen) wrap.requestFullscreen();
+      } else {
+        if (document.exitFullscreen) document.exitFullscreen();
+      }
+    });
+
+    // ---------------------------------------------------------
+    // 7. 520 AUTHOR REVIEWS GENERATOR & FILTERABLE WALL
+    // ---------------------------------------------------------
+    const revFirst = [
+      'Rachel', 'David', 'Olivia', 'Samuel', 'Grace', 'Daniel', 'Sophia', 'Michael', 'Chloe', 'Emmanuel',
+      'Victoria', 'Benjamin', 'Isabella', 'Jonathan', 'Zoe', 'Matthew', 'Abigail', 'Isaac', 'Natalie', 'Caleb',
+      'Miriam', 'Joshua', 'Faith', 'Andrew', 'Lauren', 'Joseph', 'Rebecca', 'Nathan', 'Esther', 'Liam'
+    ];
+    const revLast = [
+      'Whitmore', 'Adebayo', 'Patterson', 'Coleman', 'Brooks', 'Okonkwo', 'Hayes', 'Jenkins', 'Sullivan', 'Fletcher',
+      'Morgan', 'Lawson', 'Benson', 'Hughes', 'Nwosu', 'Palmer', 'Grant', 'Spencer', 'Douglas', 'Turner'
+    ];
+    const revTemplates = [
+      (g) => `OOpaul StoryFrame Studios captured the exact mood of my ${g} novel. Truly professional from script to final render — I wholeheartedly recommend them to every author.`,
+      (g) => `Working with Olaogun Olaleye Paul was effortless. My book trailer looked like a theatrical film preview and elevated my entire launch. Five stars without hesitation!`,
+      (g) => `Exceptional storytelling instinct and fast, courteous communication. The pacing, sound design, and visuals exceeded every expectation I had for my ${g} release.`,
+      (g) => `Professional, creative, and deeply respectful of my characters and world. I have already recommended OOpaul StoryFrame Studios to three fellow authors.`,
+      (g) => `From the first draft to the final cut, the attention to detail was remarkable. My readers couldn’t stop sharing the trailer. Highly recommended!`,
+      (g) => `Rarely do you find a studio that understands both cinema and book marketing this well. Crisp delivery, luxury aesthetics, and a genuinely great experience.`
+    ];
+
+    const reviewsData = Array.from({ length: 520 }, (_, i) => {
+      const genre = GENRES[i % GENRES.length];
+      const shortGenre = genre.split(' & ')[0];
+      return {
+        author: `${revFirst[i % revFirst.length]} ${revLast[(i * 3) % revLast.length]}`,
+        genre,
+        quote: revTemplates[i % revTemplates.length](shortGenre)
+      };
+    });
+
+    let activeReviewGenre = 'All';
+    let visibleReviewsCount = 9;
+    const reviewFiltersEl = document.getElementById('review-filters');
+    const reviewsGridEl = document.getElementById('reviews-grid');
+    const reviewsCountLabel = document.getElementById('reviews-count-label');
+    const reviewsLoadMoreBtn = document.getElementById('reviews-load-more');
+    const reviewsRemainingBadge = document.getElementById('reviews-remaining-badge');
+
+    const starSvg = `<svg class="w-4 h-4 text-gold-light" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.25l2.92 5.91 6.53.95-4.72 4.6 1.11 6.5L12 17.14l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.25z"/></svg>`;
+
+    [{ label: 'All (520)', value: 'All' }, ...GENRES.map((g) => ({ label: g.split(' & ')[0], value: g }))].forEach((cat) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.textContent = cat.label;
+      btn.dataset.value = cat.value;
+      btn.className = `filter-pill px-3.5 py-1.5 rounded-full border border-gold-subtle text-xs text-ivory-muted hover:text-ivory hover:border-gold transition-all ${cat.value === 'All' ? 'active' : ''}`;
+      btn.addEventListener('click', () => {
+        activeReviewGenre = cat.value;
+        visibleReviewsCount = 9;
+        reviewFiltersEl.querySelectorAll('.filter-pill').forEach((p) => p.classList.toggle('active', p.dataset.value === activeReviewGenre));
+        renderReviews();
+      });
+      reviewFiltersEl.appendChild(btn);
+    });
+
+    function renderReviews() {
+      const filtered = activeReviewGenre === 'All' ? reviewsData : reviewsData.filter((r) => r.genre === activeReviewGenre);
+      const slice = filtered.slice(0, visibleReviewsCount);
+      reviewsGridEl.innerHTML = '';
+
+      slice.forEach((rev) => {
+        const el = document.createElement('article');
+        el.className = 'rounded-2xl border border-gold-subtle bg-midnight-900/65 p-6 flex flex-col justify-between hover:border-gold transition-colors';
+        el.innerHTML = `
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <div class="flex items-center gap-0.5" aria-label="5 out of 5 stars">${starSvg.repeat(5)}</div>
+              <span class="text-[10px] uppercase tracking-[0.16em] text-ivory-muted">${rev.genre.split(' & ')[0]}</span>
+            </div>
+            <p class="font-serif italic text-[17px] text-ivory/90 leading-relaxed mb-5">&ldquo;${rev.quote}&rdquo;</p>
+          </div>
+          <div class="pt-4 border-t border-white/10 flex items-center justify-between">
+            <span class="text-sm text-ivory font-medium">${rev.author}</span>
+            <span class="text-[10px] uppercase tracking-[0.16em] text-gold-light">Author</span>
+          </div>
+        `;
+        reviewsGridEl.appendChild(el);
+      });
+
+      reviewsCountLabel.textContent = `Showing ${slice.length} of ${filtered.length} Reviews`;
+      const remaining = filtered.length - slice.length;
+      reviewsLoadMoreBtn.classList.toggle('hidden', remaining <= 0);
+      reviewsRemainingBadge.textContent = `+${remaining}`;
+    }
+
+    reviewsLoadMoreBtn.addEventListener('click', () => {
+      visibleReviewsCount += 12;
+      renderReviews();
+    });
+
+    renderReviews();
+
+    // --- Mobile Menu Drawer ---
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const iconOpen = document.getElementById('icon-open');
+    const iconClose = document.getElementById('icon-close');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isExpanded = mobileMenuBtn.getAttribute('aria-expanded') === 'true';
+      mobileMenuBtn.setAttribute('aria-expanded', String(!isExpanded));
+      mobileMenu.classList.toggle('hidden');
+      iconOpen.classList.toggle('hidden');
+      iconClose.classList.toggle('hidden');
+    });
+
+    document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        iconOpen.classList.remove('hidden');
+        iconClose.classList.add('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // --- Service Cards pre-fill Project Description hint ---
+    document.querySelectorAll('.service-enquire-link').forEach((link) => {
+      link.addEventListener('click', () => {
+        const serviceName = link.dataset.service;
+        const descField = document.getElementById('description');
+        if (serviceName && descField && !descField.value.includes(serviceName)) {
+          descField.value = `Interested in: ${serviceName}\n\n`;
+        }
+      });
+    });
+
+    // --- Reveal-on-Scroll IntersectionObserver ---
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12 }
+    );
+    document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+
+    // --- Active Nav Link Highlighting on Scroll ---
+    const sections = document.querySelectorAll('main section[id]');
+    const navLinks = document.querySelectorAll('.nav-link');
+    const sectionObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            const id = entry.target.getAttribute('id');
+            navLinks.forEach((link) => {
+              link.classList.toggle('active', link.getAttribute('href') === `#${id}`);
+            });
+          }
+        });
+      },
+      { rootMargin: '-40% 0px -55% 0px' }
+    );
+    sections.forEach((s) => sectionObserver.observe(s));
+
+    // --- Contact Form Client-Side Validation + Mailto Handoff ---
+    // Note: To connect a live backend or Formspree endpoint later, replace the
+    // submission handler below with a fetch('YOUR_FORMSPREE_ENDPOINT', { method: 'POST', ... }).
+    const form = document.getElementById('enquiry-form');
+    const successBox = document.getElementById('form-success');
+    const mailtoLink = document.getElementById('mailto-handoff-link');
+
+    function setError(fieldId, message) {
+      const errEl = document.querySelector(`.field-error[data-for="${fieldId}"]`);
+      const inputEl = document.getElementById(fieldId);
+      if (!errEl || !inputEl) return;
+      if (message) {
+        errEl.textContent = message;
+        errEl.classList.remove('hidden');
+        inputEl.classList.add('border-rose-400');
+      } else {
+        errEl.textContent = '';
+        errEl.classList.add('hidden');
+        inputEl.classList.remove('border-rose-400');
+      }
+    }
+
+    if (form) {
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (successBox) successBox.classList.add('hidden');
+
+        const fullName = document.getElementById('fullName').value.trim();
+        const email = document.getElementById('authorEmail').value.trim();
+        const bookTitle = document.getElementById('bookTitle').value.trim();
+        const genre = document.getElementById('genre').value;
+        const description = document.getElementById('description').value.trim();
+
+        let valid = true;
+        if (!fullName) { setError('fullName', 'Please enter your full name.'); valid = false; } else setError('fullName', '');
+        const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (!emailPattern.test(email)) { setError('authorEmail', 'Please enter a valid email address.'); valid = false; } else setError('authorEmail', '');
+        if (!bookTitle) { setError('bookTitle', 'Please enter your book title.'); valid = false; } else setError('bookTitle', '');
+        if (description.length < 10) { setError('description', 'Please share a brief description (at least 10 characters).'); valid = false; } else setError('description', '');
+
+        if (!valid) return;
+
+        const subject = encodeURIComponent(`Book Trailer Enquiry: ${bookTitle} (${genre})`);
+        const body = encodeURIComponent(
+          `Name: ${fullName}\nAuthor Email: ${email}\nBook Title: ${bookTitle}\nGenre: ${genre}\n\nProject Description:\n${description}`
+        );
+        if (mailtoLink) mailtoLink.href = `mailto:oopaul.storyframe@gmail.com?subject=${subject}&body=${body}`;
+        if (successBox) {
+          successBox.classList.remove('hidden');
+          successBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+      });
+    }
+  </script>
+</body>
+</html>
